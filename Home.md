@@ -5,7 +5,7 @@
 CS Study 시작(2024.12.12 ~ ) | 📝[학습 로그](https://github.com/2025-cs-study/2025-CS-Study/issues)
 
 ## 학습 목표
-- CS, Java 에 대해서 학습한다.
+- `CS`, `Java` 에 대해서 학습한다.
 
 - 학습한 내용을 발표하는 연습을 한다.
 
