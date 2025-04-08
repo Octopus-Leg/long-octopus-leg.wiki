@@ -1,4 +1,4 @@
-# 신입 백엔드 개발자를 위한 스터디👩🏻‍💻
+# 신입 백엔드 개발자를 위한 스터디🐙
 
 ![cs-img](https://github.com/user-attachments/assets/6f24ed8b-2338-4dab-a8e1-cfd4bc2c34ec)
 
