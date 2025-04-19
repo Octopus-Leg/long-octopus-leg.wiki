@@ -116,6 +116,8 @@ TCP, 연결, 연결 해제, 3-way handshake 과정(SYN -> SYN+ACK -> ACK), 4-way
 <details>
 <summary>(질문 작성하기)</summary>
 </details>
+
+---
 </details>
 
 <details>
