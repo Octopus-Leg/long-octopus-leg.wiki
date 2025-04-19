@@ -113,8 +113,62 @@ TCP, 연결, 연결 해제, 3-way handshake 과정(SYN -> SYN+ACK -> ACK), 4-way
 
 <details>
 <summary><h3> 03 | 운영체제 </h3></summary>
+
+
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. 뮤텍스(Mutex)와 세마포어(Semaphore)의 차이에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 컨텍스트 스위칭(Context Switching)이 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 임계영역(Critical Section)에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. 데드락에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. 운영 체제에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 커널이 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. CPU 스케줄링이란 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;8. CPU 스케줄링 방법에는 대표적으로 어떤 것들이 있나요?</summary>
+
+```
+```
 </details>
 
 ---
@@ -122,15 +176,230 @@ TCP, 연결, 연결 해제, 3-way handshake 과정(SYN -> SYN+ACK -> ACK), 4-way
 
 <details>
 <summary><h3> 04 | 데이터베이스 </h3></summary>
+
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. 정규화에 대해 설명해주세요.(제1정규형 ~ BCNF정규형)</summary>
+
+```
+```
 </details>
+
+<details>
+<summary>&nbsp;2. 이상 현상 종류에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. DELETE, TRUNCATE, DROP의 차이를 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. 트랜잭션이 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. 트랜잭션의 특징은 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 트랜잭션의 상태에 대해서 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. 트랜잭션의 격리수준에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;8. 트랜잭션의 연산 중, Commit과 Rollback에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;9. 무결성이 무엇인지, 무결성 제약 조건은 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;10. RDBMS와 NoSQL의 차이에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;11. Redis의 특징에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;12. Index와 Index의 장/단점에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;13. 인덱스를 매 필드마다 설정하는 것이 좋을까요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;14. Index의 B+ 트리가 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;15. 해시 인덱스 방식과 B+ 트리 인덱스 방식의 차이에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;16. DBMS는 Index를 어떻게 관리하고 있나요?(Index 자료구조)</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;17. JOIN은 어떨 때 사용하는 것인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;18. Inner join과 Outer join의 차이를 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;19. JOIN에서 ON과 WHERE의 차이를 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;20. 중첩 루프 조인이 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+---
 </details>
 
 <details>
 <summary><h3> 05 | 자료 구조 </h3></summary>
+
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. Array(List)의 가장 큰 특징과 그로 인해 발생하는 장단점에 대해 설명해주세요.</summary>
+
+```
+```
 </details>
+
+<details>
+<summary>&nbsp;2. Stack과 Queue, Tree와 Heap의 구조에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. Stack과 Queue을 실사용 예를 들어 간단히 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. Array와 ArrayList의 차이점에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. Array와 LinkedList의 장단점에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 해시 테이블(Hash Table)과 시간 복잡도에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. 해쉬맵과 해시 테이블의 차이점에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;8. 그래프와 트리의 차이점은 어떤 것이 있는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;9. 이진 탐색 트리는 어떤 문제점이 있고 이를 해결하기 위한 두가지의 트리에 대해 설명하세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;10. 힙에 대해 설명하고, 최소힙과 최대힙의 특징에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;11. 이진 트리와 이진 탐색 트리에 대해 설명하세요.</summary>
+
+```
+```
+</details>
+
+---
 </details>
 
