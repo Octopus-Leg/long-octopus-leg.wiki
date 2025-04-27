@@ -147,6 +147,7 @@ TCP, 연결, 연결 해제, 3-way handshake 과정(SYN -> SYN+ACK -> ACK), 4-way
 <summary>&nbsp;5. 운영 체제에 대해 설명해주세요.</summary>
 
 ```
+애플리케이션이 실행
 ```
 </details>
 
@@ -154,6 +155,7 @@ TCP, 연결, 연결 해제, 3-way handshake 과정(SYN -> SYN+ACK -> ACK), 4-way
 <summary>&nbsp;6. 커널이 무엇인지 설명해주세요.</summary>
 
 ```
+운영 체제와 애플리케이션 사이
 ```
 </details>
 
@@ -161,6 +163,7 @@ TCP, 연결, 연결 해제, 3-way handshake 과정(SYN -> SYN+ACK -> ACK), 4-way
 <summary>&nbsp;7. CPU 스케줄링이란 무엇인가요?</summary>
 
 ```
+작업 순서
 ```
 </details>
 
@@ -168,6 +171,7 @@ TCP, 연결, 연결 해제, 3-way handshake 과정(SYN -> SYN+ACK -> ACK), 4-way
 <summary>&nbsp;8. CPU 스케줄링 방법에는 대표적으로 어떤 것들이 있나요?</summary>
 
 ```
+FCFS, SJF, ...
 ```
 </details>
 
