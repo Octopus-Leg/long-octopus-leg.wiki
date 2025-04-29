@@ -127,6 +127,7 @@ TCP, 연결, 연결 해제, 3-way handshake 과정(SYN -> SYN+ACK -> ACK), 4-way
 <summary>&nbsp;2. 컨텍스트 스위칭(Context Switching)이 무엇인지 설명해주세요.</summary>
 
 ```
+프로세스/스레드 상태 저장 및 복원, CPU 제어권 전환, 오버헤드
 ```
 </details>
 
@@ -134,6 +135,7 @@ TCP, 연결, 연결 해제, 3-way handshake 과정(SYN -> SYN+ACK -> ACK), 4-way
 <summary>&nbsp;3. 임계영역(Critical Section)에 대해 설명해주세요.</summary>
 
 ```
+공유 자원 동시 접근 금지, 상호 배제(Mutual Exclusion) 필요
 ```
 </details>
 
@@ -141,6 +143,7 @@ TCP, 연결, 연결 해제, 3-way handshake 과정(SYN -> SYN+ACK -> ACK), 4-way
 <summary>&nbsp;4. 데드락에 대해 설명해주세요.</summary>
 
 ```
+자원 점유 및 대기, 상호 배제, 비선점, 순환 대기, 교착 상태(Deadlock State)
 ```
 </details>
 
