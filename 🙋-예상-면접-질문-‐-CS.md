@@ -127,7 +127,7 @@ TCP, 연결, 연결 해제, 3-way handshake 과정(SYN -> SYN+ACK -> ACK), 4-way
 <summary>&nbsp;2. 컨텍스트 스위칭(Context Switching)이 무엇인지 설명해주세요.</summary>
 
 ```
-프로세스/스레드 상태 저장 및 복원, CPU 제어권 전환, 오버헤드
+PCB, 프로세스/스레드 상태 저장 및 복원, CPU 제어권 전환
 ```
 </details>
 
