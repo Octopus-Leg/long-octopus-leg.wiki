@@ -135,7 +135,7 @@ PCB, 프로세스/스레드 상태 저장 및 복원, CPU 제어권 전환
 <summary>&nbsp;3. 임계영역(Critical Section)에 대해 설명해주세요.</summary>
 
 ```
-공유 자원 동시 접근 금지, 상호 배제(Mutual Exclusion) 필요
+공유 자원 동시 접근 금지 / 상호 배제, 한정 대기, 융통성 / 뮤텍스, 세마포어
 ```
 </details>
 
