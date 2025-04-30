@@ -119,7 +119,7 @@ TCP, 연결, 연결 해제, 3-way handshake 과정(SYN -> SYN+ACK -> ACK), 4-way
 <summary>&nbsp;1. 뮤텍스(Mutex)와 세마포어(Semaphore)의 차이에 대해 설명해주세요.</summary>
 
 ```
-락(Lock), 스레드 접근 가능, 소유권
+스레드 접근 가능, 소유권
 ```
 </details>
 
