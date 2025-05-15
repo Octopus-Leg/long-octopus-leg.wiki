@@ -192,35 +192,35 @@ PCB / 프로세스/스레드 상태 저장 및 복원 / CPU 제어권 전환
 ```
 ```
 </details>
-
+제1정규형, 도메인, 원자값 / 제2정규형, 부분 함수 종속성 / 제3정규형, 이행적 함수 종속 / BCNF정규형, 결정자, 후보키
 <details>
 <summary>&nbsp;2. 이상 현상 종류에 대해 설명해주세요.</summary>
 
 ```
 ```
 </details>
-
+삽입 이상, 삭제 이상, 갱신 이상, 데이터 중복
 <details>
 <summary>&nbsp;3. DELETE, TRUNCATE, DROP의 차이를 설명해주세요.</summary>
 
 ```
 ```
 </details>
-
+COMMIT, ROLLBACK, 삭제
 <details>
 <summary>&nbsp;4. 트랜잭션이 무엇인지 설명해주세요.</summary>
 
 ```
 ```
 </details>
-
+데이터베이스, 작업 단위
 <details>
 <summary>&nbsp;5. 트랜잭션의 특징은 무엇인지 설명해주세요.</summary>
 
 ```
 ```
 </details>
-
+원자성(Atomicity), 일관성(Consistency), 독립성(Isolation), 지속성(Durability)
 <details>
 <summary>&nbsp;6. 트랜잭션의 상태에 대해서 설명해주세요.</summary>
 
