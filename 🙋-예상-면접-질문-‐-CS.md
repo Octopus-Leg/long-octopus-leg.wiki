@@ -225,6 +225,7 @@ COMMIT, ROLLBACK, 삭제
 <summary>&nbsp;6. 트랜잭션의 상태에 대해서 설명해주세요.</summary>
 
 ```
+활동(Active) - 실행중, 부분 완료(Partially Committed) - 마지막 연산까지 실행했지만 아직 커밋X, 완료(Committed) - 커밋, 실패(Failed) - 오류 발생하여 중단, 철회(Aborted) - 트랜잭션 취소 원래대로 복구
 ```
 </details>
 
@@ -232,6 +233,7 @@ COMMIT, ROLLBACK, 삭제
 <summary>&nbsp;7. 트랜잭션의 격리수준에 대해 설명해주세요.</summary>
 
 ```
+Serializable(가장 높은 격리 수준) - 완전한 격리 보장 / Repeatable Read / Read Committed - 커밋된 것만 읽기 가능/ Read Uncommitted(가장 낮은 격리 수준)
 ```
 </details>
 
@@ -239,6 +241,7 @@ COMMIT, ROLLBACK, 삭제
 <summary>&nbsp;8. 트랜잭션의 연산 중, Commit과 Rollback에 대해 설명해주세요.</summary>
 
 ```
+Commit - 연산이 정상적으로 실행되면 모든 변경사항이 데이터베이스에 영구저장, 롤백 불가능 / Rollback - 모든 변경사항 취소되고 트랜잭션 이전 상태로 되돌아감.
 ```
 </details>
 
@@ -246,6 +249,7 @@ COMMIT, ROLLBACK, 삭제
 <summary>&nbsp;9. 무결성이 무엇인지, 무결성 제약 조건은 무엇인지 설명해주세요.</summary>
 
 ```
+데이터의 정확성, 일관성, 유효성을 유지하는 것 / 개체, 참조, 도메인 무결성
 ```
 </details>
 
@@ -253,6 +257,7 @@ COMMIT, ROLLBACK, 삭제
 <summary>&nbsp;10. RDBMS와 NoSQL의 차이에 대해 설명해주세요.</summary>
 
 ```
+RDBMS - 관계형 모델에 기반 테이블 간 관계를 통해 데이터 구조화, SQL 사용 / NoSQL - 스키마 유연, 대용량 데이터 처리에 적합, 수평적 확장이 용이, 각 종류
 ```
 </details>
 
