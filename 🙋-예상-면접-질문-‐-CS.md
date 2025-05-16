@@ -300,6 +300,7 @@ RDBMS - 관계형 모델에 기반 테이블 간 관계를 통해 데이터 구�
 <summary>&nbsp;16. DBMS는 Index를 어떻게 관리하고 있나요?(Index 자료구조)</summary>
 
 ```
+B+ 트리, 범위 검색에 효율적, 루트노드, 리프노드(여기에 값과 레코드 위치정보/연결리스트 순차적 접근 지원)
 ```
 </details>
 
@@ -307,6 +308,7 @@ RDBMS - 관계형 모델에 기반 테이블 간 관계를 통해 데이터 구�
 <summary>&nbsp;17. JOIN은 어떨 때 사용하는 것인지 설명해주세요.</summary>
 
 ```
+여러 테이블의 데이텉를 조합, 일대일, 일대다, 다대다 표현 가능
 ```
 </details>
 
@@ -314,6 +316,7 @@ RDBMS - 관계형 모델에 기반 테이블 간 관계를 통해 데이터 구�
 <summary>&nbsp;18. Inner join과 Outer join의 차이를 설명해주세요.</summary>
 
 ```
+inner join- 교집합과 유사, outer join - left, right, full outer join, 조인 조건 만족하지 않는 행도 결과에 포함.
 ```
 </details>
 
@@ -321,6 +324,7 @@ RDBMS - 관계형 모델에 기반 테이블 간 관계를 통해 데이터 구�
 <summary>&nbsp;19. JOIN에서 ON과 WHERE의 차이를 설명해주세요.</summary>
 
 ```
+on - 연산 자체에 대한 조건, where - join이 완료된 결과에 대한 필터링
 ```
 </details>
 
@@ -328,6 +332,7 @@ RDBMS - 관계형 모델에 기반 테이블 간 관계를 통해 데이터 구�
 <summary>&nbsp;20. 중첩 루프 조인이 무엇인지 설명해주세요.</summary>
 
 ```
+이중 for 문과 유사, 외부 테이블의 행을 하나씩 읽고, 각 행에 대해 내부 테이블의 모든 행을 스캔
 ```
 </details>
 
