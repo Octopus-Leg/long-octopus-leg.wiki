@@ -265,6 +265,7 @@ RDBMS - 관계형 모델에 기반 테이블 간 관계를 통해 데이터 구�
 <summary>&nbsp;11. Redis의 특징에 대해 설명해주세요.</summary>
 
 ```
+In-memory / 데이터 구조(String, List, Set, Hash, Sorted Set) / Pub/Sub / 캐싱, 메시지 브로커, 큐, 세션 관리
 ```
 </details>
 
@@ -272,6 +273,7 @@ RDBMS - 관계형 모델에 기반 테이블 간 관계를 통해 데이터 구�
 <summary>&nbsp;12. Index와 Index의 장/단점에 대해 설명해주세요.</summary>
 
 ```
+SELECT 성능 향상, INSERT/UPDATE 비용 증가
 ```
 </details>
 
@@ -279,6 +281,7 @@ RDBMS - 관계형 모델에 기반 테이블 간 관계를 통해 데이터 구�
 <summary>&nbsp;13. 인덱스를 매 필드마다 설정하는 것이 좋을까요?</summary>
 
 ```
+선택, 쓰기 성능 저하, 디스크 낭비
 ```
 </details>
 
@@ -286,6 +289,7 @@ RDBMS - 관계형 모델에 기반 테이블 간 관계를 통해 데이터 구�
 <summary>&nbsp;14. Index의 B+ 트리가 무엇인지 설명해주세요.</summary>
 
 ```
+균형 트리, 리프 노드, 순차 접근
 ```
 </details>
 
@@ -293,6 +297,7 @@ RDBMS - 관계형 모델에 기반 테이블 간 관계를 통해 데이터 구�
 <summary>&nbsp;15. 해시 인덱스 방식과 B+ 트리 인덱스 방식의 차이에 대해 설명해주세요.</summary>
 
 ```
+해시 함수, 등가 검색 / 균형 트리, 범위 검색
 ```
 </details>
 
