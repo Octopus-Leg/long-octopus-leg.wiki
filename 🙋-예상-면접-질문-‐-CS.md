@@ -351,6 +351,7 @@ on - 연산 자체에 대한 조건, where - join이 완료된 결과에 대한 
 <summary>&nbsp;1. Array(List)의 가장 큰 특징과 그로 인해 발생하는 장단점에 대해 설명해주세요.</summary>
 
 ```
+연속된 메모리 공간, 크기 고정
 ```
 </details>
 
@@ -358,6 +359,7 @@ on - 연산 자체에 대한 조건, where - join이 완료된 결과에 대한 
 <summary>&nbsp;2. Stack과 Queue, Tree와 Heap의 구조에 대해 설명해주세요.</summary>
 
 ```
+LIFO / FIFO / 계층 구조 / 완전 이진 트리
 ```
 </details>
 
@@ -365,6 +367,7 @@ on - 연산 자체에 대한 조건, where - join이 완료된 결과에 대한 
 <summary>&nbsp;3. Stack과 Queue을 실사용 예를 들어 간단히 설명해주세요.</summary>
 
 ```
+브라우저 방문 기록, 함수 호출 / 프린터 대기열, 콜센터, 메시지 큐
 ```
 </details>
 
@@ -372,6 +375,7 @@ on - 연산 자체에 대한 조건, where - join이 완료된 결과에 대한 
 <summary>&nbsp;4. Array와 ArrayList의 차이점에 대해 설명해주세요.</summary>
 
 ```
+고정 크기, 기본 타입과 객체 저장 / 동적 크기, 객체 저장
 ```
 </details>
 
@@ -379,6 +383,7 @@ on - 연산 자체에 대한 조건, where - join이 완료된 결과에 대한 
 <summary>&nbsp;5. Array와 LinkedList의 장단점에 대해 설명해주세요.</summary>
 
 ```
+인덱스, 접근 / 포인터, 삽입/삭제
 ```
 </details>
 
@@ -386,6 +391,7 @@ on - 연산 자체에 대한 조건, where - join이 완료된 결과에 대한 
 <summary>&nbsp;6. 해시 테이블(Hash Table)과 시간 복잡도에 대해 설명해주세요.</summary>
 
 ```
+키-값, 해시 함수 / 검색, 삽입, 삭제: O(1), 검색, 삽입, 삭제: O(n)
 ```
 </details>
 
