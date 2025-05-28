@@ -2,69 +2,1410 @@
 <details>
 <summary><h3> 05 | 참조 타입 </h3></summary>
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. 자바의 기본 타입(원시 타입)과 참조 타입에는 어떤 것들이 있나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 기본 타입과 참조 타입의 차이점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 자바의 메모리 영역에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. 스택과 힙 영역의 차이점을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. 메소드 영역에 저장되는 정보에는 무엇이 포함되나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 자바에서 == 연산자와 .equals() 메소드의 차이점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. 배열에서 == 연산자를 사용할 때 주의해야 할 점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;8. NullPointerException이 발생하는 경우와 예방 방법은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;9. 자바에서 null을 사용하는 이유와 그로 인해 발생할 수 있는 문제점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;10. 참조 타입 변수에 null을 대입하는 경우 어떤 일이 발생하나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;11. 가비지 컬렉션(Garbage Collection)에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;12. 자바에서 문자열을 생성하는 두 가지 방법과 그 차이점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;13. String의 immutable 속성이 의미하는 바와 그 장단점은 무엇인가요?(String 객체가 불변인 이유에 대해 아는대로 설명해주세요.)</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;14. 생성자(Constructor)에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;15. String, StringBuffer, StringBuilder의 차이를 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;16. 배열과 일반 변수의 차이점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;17. 배열의 선언과 초기화에서 흔히 발생할 수 있는 오류는 어떤 것이 있나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;18. 배열을 사용할 때 발생할 수 있는 ArrayIndexOutOfBoundsException과 NullPointerException의 차이점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;19. 깊은 복사와 얕은 복사의 차이점에 대해서 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;20. for-each 문의 장단점에 대해 설명해 주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;21. Enum의 특징에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;22. String str1 = new String("Hello").intern(); 의 메모리 할당 과정을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;23. main() 메소드의 (String[] args) 매개변수의 용도는 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;24. ArrayList와 LinkedList의 차이점에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;25. synchronized에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;26. 오버로딩과 오버라이딩에 대해 설명해주세요.</summary>
+
+```
+```
 </details>
 </details>
 
 <details>
 <summary><h3> 06 | 클래스 </h3></summary>
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. 인스턴스 멤버와 정적 멤버의 차이점을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;2. this 키워드는 어떤 경우에 사용하나요? 예시를 들어 설명해 주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 정적 메소드와 인스턴스 메소드의 차이점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. static에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. static을 사용하는 이유에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. final 필드에 대해 설명해 주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. 불변 객체가 무엇인지 설명하고 대표적인 Java의 예시를 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;8. 불변 객체나 final을 굳이 사용해야 하는 이유가 있을까요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;9. 상수와 final 필드의 차이점은 무엇인가요? 각각 어떤 경우에 사용하나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;10. 자바에서 패키지를 사용하는 이유와 장점에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;11. Getter와 Setter 메소드에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;12. 싱글톤 패턴에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;13. import 문의 역할은 무엇이며, import java.util.*;와 import java.util.Date;의 차이를 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;14. 접근 제한자(Access Modifier)에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;15. default 접근 제한자와 protected 접근 제한자 사이의 차이점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;16. 클래스와 객체의 차이점은 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;17. 객체지향 프로그래밍의 특징 4가지에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;18. 객체지향 프로그래밍의 5대 원칙에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;19. Java의 main() 메소드가 static인 이유에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;20. 생성자의 특징과 용도는 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;21. new 연산자는 어떤 역할을 하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;22. 필드와 변수의 차이점(선언, 존재, 사용 위치)에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;23. 객체 생성 시 메모리에서 일어나는 일을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;24. 클래스의 구성 멤버에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;25. 스프링에서 setter 쓰지 말라고 하는 이유를 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;26. NullPointerException은 Optional 클래스로 해결할 수 있다고 했는데, Optional 클래스란 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;27. Optional은 java8에 도입되었습니다. 이외에 java8의 특징에 대해 설명해주세요.</summary>
+
+```
+```
 </details>
 </details>
 
 <details>
 <summary><h3> 07 | 상속 </h3></summary>
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. 상속은 무엇이고, 왜 사용하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 자바에서 클래스는 다중 상속을 지원하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 인터페이스에도 동일한 메소드가 상속되지 않나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. 자식 클래스에서 부모 클래스의 생성자는 어떻게 호출하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. 부모 클래스에 기본 생성자가 없다면 어떻게 해야 하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 오버라이딩과 오버로딩의 차이점에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. @Override 어노테이션의 역할이 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;8. 자식 메소드 내에서 부모 메소드는 어떻게 호출하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;9. final 메소드와 final 클래스에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;10. protected 접근 제한자에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;11. 다른 패키지에 있는 자식 클래스가 부모 클래스의 protected 멤버에 접근할 때는 어떻게 해야 하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;12. 자동 타입 변환과 강제 타입 변환에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;13. 추상 클래스와 인터페이스의 차이점에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;14. 다형성(Polymorphism)이 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;15. 다형성이 객체지향 프로그래밍에서 왜 중요한지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;16. Field Polymorphism과 Parameter Polymorphism의 차이를 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;17. 상속을 구현하기 위해 필요한 기능을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;18. instanceof 연산자의 역할에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;19. 객체의 타입을 확인하는 것은 어떤 상황에 필요한지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;20. instanceof 연산자를 사용하는 방법 이외에 객체 타입을 확인할 방법을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;21. 추상 클래스(Abstract Class)와 실체 클래스(Concrete Class)의 차이를 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;22. 추상 메소드란 무엇이며, 자식 클래스에서 어떻게 사용되는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;23. 추상 클래스가 객체를 직접 생성할 수 없는 이유를 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;24. 봉인된 클래스(Sealed Class)에 대해서 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;25. 봉인된 클래스에서 자식 클래스는 어떤 키워드로 선언할 수 있는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;26. Java에서 봉인된 클래스가 도입되기 전에는 어떻게 상속 제한을 구현했는지 설명해주세요.</summary>
+
+```
+```
 </details>
 </details>
 
 <details>
 <summary><h3> 08 | 인터페이스 </h3></summary>
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. 인터페이스가 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 인터페이스를 사용하는 이유를 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 다형성을 구현하기 위해 인터페이스와 추상 클래스 중 어떤 것을 선호하시나요? 그 이유는 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. Java에서 인터페이스를 어떻게 선언하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. implements 키워드의 역할은 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 인터페이스에서 상수 필드를 사용하는 이유는 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. 인터페이스의 상수 필드와 클래스의 상수 필드에는 어떤 차이가 있나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;8. 추상 메소드가 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;9. 인터페이스의 추상 메소드를 구현 클래스에서 재정의할 때 주의해야 할 점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;10. 인터페이스의 디폴트 메소드는 무엇이고, 왜 필요한지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;11. 디폴트 메소드가 기존 Java 인터페이스와 어떻게 다른가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;12. 정적 메소드가 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;13. 인터페이스의 정적 메소드와 클래스의 정적 메소드의 차이는 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;14. 인터페이스에서 정적 메소드를 사용하는 경우를 예로 들어 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;15. private 메소드가 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;16. 인터페이스에서 private 메소드를 사용하는 이유는 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;17. 인터페이스의 private 메소드와 private 정적 메소드의 차이점은 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;18. 인터페이스 상속과 구현에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;19. 인터페이스 다형성에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;20. Java에서 sealed 클래스와 sealed 인터페이스를 상속받을 때, 하위 클래스와 인터페이스를 선언하는 방식에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;21. instanceof 사용을 지양해야 하는 이유에 대해 설명해주세요.</summary>
+
+```
+```
 </details>
 </details>
 
 <details>
 <summary><h3> 09 | 중첩 선언과 익명 객체 </h3></summary>
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. 중첩 클래스가 무엇이고, 어떤 경우에 사용하나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 중첩 클래스의 종류와 각각의 특징에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 로컬 클래스와 익명 클래스의 차이점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. 인스턴스 멤버 클래스를 사용하는 이유는 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. 인스턴스 멤버 클래스와 정적 멤버 클래스의 차이점을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 정적 멤버 클래스를 사용할 때의 장단점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. 로컬 클래스를 사용하는 이유는 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;8. 메소드 내부에서 로컬 클래스를 선언했을 때의 장단점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;9. 인스턴스 멤버 클래스와 정적 멤버 클래스에서 바깥 클래스의 멤버에 접근하는 방식의 차이점을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;10. 중첩 클래스에서 바깥 클래스의 인스턴스를 참조하려면 어떻게 해야 하나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;11. 클래스 내부에 인터페이스를 중첩하여 선언하는 이유는 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;12. 익명 객체를 사용하는 이유가 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;13. 익명 객체 내에서 'this' 키워드는 어떤 객체를 참조하나요?</summary>
+
+```
+```
 </details>
 </details>
 
 <details>
 <summary><h3> 10 | 라이브러리와 모듈 </h3></summary>
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. 자바 라이브러리가 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 모듈에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 모듈 기술자(module-info.java)에 기술되는 키워드인 `exports, requires, transitive`에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. 집합 모듈에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. `open, opens`에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 작은 사이즈의 자바 실행환경이 필요한 경우에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. java.base 모듈에는 어떤 패키지가 있는지 설명해주세요.</summary>
+
+```
+```
+</details>
+</details>
+<details>
+<summary><h3> 11 | 예외처리 </h3></summary>
+<details>
+<summary>&nbsp;1. 자바에서 예외란 무엇이며, 에러와는 어떻게 다른지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 일반 예외와 실행 예외의 차이점은 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. try-catch-finally 블록의 실행 순서를 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. try-with-resource 구문은 무엇이며 어떤 장점이 있는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. 예외처리에서 `throws`와 `throw`의 차이점을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 사용자 정의 예외를 만드는 이유와 방법을 설명해주세요.</summary>
+
+```
+```
 </details>
 </details>
 
 <details>
 <summary><h3> 13 | 제너릭 </h3></summary>
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. 제네릭이 무엇인지, 왜 쓰는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 제네릭을 사용하지 않고 Object 타입으로만 처리할 경우에 어떤 문제가 발생할 수 있나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 제네릭 타입이란 무엇인지, 어떻게 사용하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. 왜 외부에서 제네릭 타입을 사용할 때 타입 파라미터에 구체적인 타입을 지정해야 하나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. 제네릭 메소드(Generic Method)란 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 제한된 타입 파라미터(Bounded Type Parameter)가 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. 와일드카드 타입 파라미터(Wildcard Type Parameter)란 무엇인지, 어떻게 사용하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;8. 제네릭의 불공변성에 대해 간단히 설명해주세요.</summary>
+
+```
+```
 </details>
 </details>
 
 <details>
 <summary><h3> 14 | 멀티 스레드 </h3></summary>
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. `synchronized`에 대해 아는 대로 말해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;2. synchronized 메소드와 synchronized 블록의 차이점은 무엇인가요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 스레드를 안전하게 종료하는 방법에 대해서 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. interrupt() 메소드는 스레드에 어떤 영향을 미치나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. 데몬 스레드란 무엇이며, 어떤 경우에 사용하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 데몬 스레드와 일반 스레드의 차이점은 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. 스레드풀이란 무엇이고, 왜 사용하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;8. Executors.newCachedThreadPool()과 Executors.newFixedThreadPool()의 차이점은 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;9. 멀티 프로세스와 멀티 스레드의 차이점에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;10. 메인 스레드에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;11. 작업 스레드를 생성하는 방법에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;12. 스레드 상태엔 어떤 것이 있고, 각 상태에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;13. 컨텍스트 스위칭에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;14. 공유 자원과 임계 영역에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;15. StringBuffer와 StringBuilder를 동시성과 관련해서 설명해주세요.</summary>
+
+```
+```
 </details>
 </details>
 
 <details>
 <summary><h3> 17 | 스트림 요소 처리 </h3></summary>
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. Java의 스트림(Stream)이 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;2. Collection과 Stream의 차이점을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 내부 반복자와 외부 반복자의 차이점을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. I/O Stream이 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. 필터 스트림이 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 버퍼링과 Buffered 필터 스트림에 대해서 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. 스트림 파이프라인(pipelines)이 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;8. 문자 스트림이 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;9. 스트림을 생성하는 방법에 대해 아는대로 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;10. Files.lines() 메소드를 사용하여 파일로부터 스트림을 얻는 과정을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;11. 스트림의 필터링 메소드에 대해서 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;12. 스트림에서 map()과 flatMap()의 차이점을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;13. 기본 타입 스트림(IntStream, LongStream, DoubleStream)에서 요소를 변환하는 방법에 대해서 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;14. 스트림 요소를 정렬하는 방법에 대해서 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;15. Comparable, Comparator의 차이점에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;16. 스트림에서 루핑이란 무엇인지 설명하고, peek()와 forEach() 메소드의 차이점에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;17. 함수형 인터페이스란 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;18. Consumer 인터페이스는 어떤 역할을 하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;19. 스트림에서 지연 연산(lazy evaluation)이란 무엇이며, 어떤 장점이 있는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;20. peek() 메소드를 사용하여 데이터를 수정하는 것이 권장되지 않는 이유에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;21. 스트림에서 매칭이란 무엇인지 설명하고, 어떤 메소드가 있는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;22. Predicate 인터페이스는 어떤 역할을 하는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;23. Optional 클래스에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;24. OptionalDouble, OptionalInt, OptionalLong과 같은 기본형 특화 Optional 클래스들이 존재하는 이유에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;25. reduce() 메소드에 identity 매개값의 유무에 따른 차이점에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;26. BinaryOperator 인터페이스의 역할에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;27. collect() 메소드의 용도와 역할에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;28. Collector와 Collectors에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;29. Collectors.groupingBy()에서 두 번째 매개변수의 역할은 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;30. 동시성과 병렬성에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;31. 병렬 스트림의 내부 동작 방식(포크조인 프레임워크)을 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;32. 병렬 처리 성능에 영향을 미치는 요인은 어떤게 있는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;33. 병렬 스트림 사용시 데이터의 순서(ordering)가 유지되는지 설명해주세요.</summary>
+
+```
+```
 </details>
 </details>
 
 <details>
 <summary><h3> 21 | 자바 21에서 강화된 언어 및 라이브러리 </h3></summary>
 <details>
-<summary>(질문 작성하기)</summary>
+<summary>&nbsp;1. 자바 21에서 강화된 내용을 간략하게 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;2. var의 역할이 무엇인지 설명하고, 사용하는 것을 추천하지 않는 이유에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 자바 17 이전과 자바 21 이후 switch 문의 null 처리에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;4. 가드에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;5. switch 문에서 인터페이스 타입의 표현값이 어떻게 사용되는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;6. 자바 21에서 지원하는 레코드 패턴에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;7. 가상 스레드(Virtual Thread)란 무엇이고, 플랫폼 스레드와의 차이에 대해 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;8. 가상 스레드를 생성하는 메서드에 대해서 설명해 주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;9. 가상 스레드를 스레드풀에 넣어서 풀링해서 써도 될까요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;10. SequencedCollection은 왜 도입되었나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;11. LinkedHashSet과 SequencedSet의 차이점이 무엇인지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;12. 순차 컬렉션이 없는 환경에서 순서를 보장하기 위한 방법으로 무엇이 있을까요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;13. 불변 순차 컬렉션을 어떻게 만들 수 있나요?</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;14. 자바 21에서는 문자셋이 어떻게 바뀌었는지 설명해주세요.</summary>
+
+```
+```
+</details>
+
+<details>
+<summary>&nbsp;15. 운영체제마다 다른 문자셋을 썼을 때 발생 가능한 문제에 대해서 설명해주세요.</summary>
+
+```
+```
 </details>
 </details>
