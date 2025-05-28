@@ -54,6 +54,7 @@
 <summary>&nbsp;8. NullPointerException이 발생하는 경우와 예방 방법은 무엇인가요?</summary>
 
 ```
+참조 변수가 null인 상태에서 객체의 데이터나 메소드 사용 / null 체크 습관화, 초기화, Optional 클래스
 ```
 </details>
 
@@ -61,6 +62,7 @@
 <summary>&nbsp;9. 자바에서 null을 사용하는 이유와 그로 인해 발생할 수 있는 문제점은 무엇인가요?</summary>
 
 ```
+'값이 없다', '초기화되지 않았다' 상태 표현 / NullPointerException 발생, 가독성 저하 / Optional
 ```
 </details>
 
@@ -68,6 +70,7 @@
 <summary>&nbsp;10. 참조 타입 변수에 null을 대입하는 경우 어떤 일이 발생하나요?</summary>
 
 ```
+대입 자체로는 예외 발생 X. 객체를 사용할 수 없게 되고, 어떤 변수에서도 객체를 참조하지 않으면 가비지 컬렉터에 의해 메모리에서 제거됨.
 ```
 </details>
 
@@ -75,6 +78,7 @@
 <summary>&nbsp;11. 가비지 컬렉션(Garbage Collection)에 대해 설명해주세요.</summary>
 
 ```
+JVM이 자동으로 사용하지 않는 객체들을 찾아 메모리에서 해제(참조가 존재하지 않을 때)
 ```
 </details>
 
@@ -82,6 +86,8 @@
 <summary>&nbsp;12. 자바에서 문자열을 생성하는 두 가지 방법과 그 차이점은 무엇인가요?</summary>
 
 ```
+리터럴 방식 / new 연산자 방식 , 리터럴은 String pool에 저장되어 같은 값이면 같은 객체를 참조 / new 연산자 방식은 힙에 항상 새로운 객체 생성.
+리터럴 방식이 메모리 효율적
 ```
 </details>
 
@@ -89,6 +95,8 @@
 <summary>&nbsp;13. String의 immutable 속성이 의미하는 바와 그 장단점은 무엇인가요?(String 객체가 불변인 이유에 대해 아는대로 설명해주세요.)</summary>
 
 ```
+한번 생성된 String 객체의 내용을 변경할 수 없음. 수정하면 새로운 String 객체 생성.
+String pool에서 효율적인 관리, 스레드 안전성 보장의 장점 / 문자열 연산할 때마다 새로운 객체 생성 -> 이 때는 StringBuilder나 StringBuffer 사용.
 ```
 </details>
 
@@ -96,6 +104,7 @@
 <summary>&nbsp;14. 생성자(Constructor)에 대해 설명해주세요.</summary>
 
 ```
+클래스 이름과 동일, 반환 타입 없음, 다른 생성자 없으면 컴파일러가 기본 생성자 자동 생성, 생성자 오버로딩, this()로 다른 생성자 호출 가능
 ```
 </details>
 
