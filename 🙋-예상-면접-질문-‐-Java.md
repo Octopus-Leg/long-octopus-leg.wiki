@@ -5,6 +5,7 @@
 <summary>&nbsp;1. 자바의 기본 타입(원시 타입)과 참조 타입에는 어떤 것들이 있나요?</summary>
 
 ```
+정수형(byte/short/int/long), 실수형(float/double), 문자형(char), 논리형(boolean) / 참조 타입(배열/열거/클래스/인터페이스)
 ```
 </details>
 
@@ -12,6 +13,7 @@
 <summary>&nbsp;2. 기본 타입과 참조 타입의 차이점은 무엇인가요?</summary>
 
 ```
+값 저장 vs 주소 저장, 스택 영역 vs 힙 영역, null 허용 여부
 ```
 </details>
 
@@ -19,6 +21,7 @@
 <summary>&nbsp;3. 자바의 메모리 영역에 대해 설명해주세요.</summary>
 
 ```
+메소드 영역, 힙 영역, 스택 영역
 ```
 </details>
 
@@ -26,6 +29,7 @@
 <summary>&nbsp;4. 스택과 힙 영역의 차이점을 설명해주세요.</summary>
 
 ```
+메모리 할당, LIFO, 가비지 컬렉션
 ```
 </details>
 
@@ -33,6 +37,7 @@
 <summary>&nbsp;5. 메소드 영역에 저장되는 정보에는 무엇이 포함되나요?</summary>
 
 ```
+클래스 바이트코드, 메타데이터, 메소드 정보, 정적 변수, 상수 풀, 런타임 상수 풀
 ```
 </details>
 
@@ -40,6 +45,7 @@
 <summary>&nbsp;6. 자바에서 == 연산자와 .equals() 메소드의 차이점은 무엇인가요?</summary>
 
 ```
+동등성, 동일성
 ```
 </details>
 
