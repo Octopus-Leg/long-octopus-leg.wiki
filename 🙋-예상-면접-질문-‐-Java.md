@@ -120,6 +120,9 @@ String pool에서 효율적인 관리, 스레드 안전성 보장의 장점 / �
 <summary>&nbsp;15. String, StringBuffer, StringBuilder의 차이를 설명해주세요.</summary>
 
 ```
+String: 불변(Immutable)
+StringBuffer: 가변(Mutable), synchronized(O), 멀티스레드
+StringBuilder: StringBuffer와 동일, synchronized(X), 단일스레드
 ```
 </details>
 
@@ -127,6 +130,8 @@ String pool에서 효율적인 관리, 스레드 안전성 보장의 장점 / �
 <summary>&nbsp;16. 배열과 일반 변수의 차이점은 무엇인가요?</summary>
 
 ```
+배열: 힙 메모리, 인덱스, 참조 타입, 연속 할당
+일반 변수: 스택 메모리, 기본 타입
 ```
 </details>
 
@@ -134,6 +139,9 @@ String pool에서 효율적인 관리, 스레드 안전성 보장의 장점 / �
 <summary>&nbsp;17. 배열의 선언과 초기화에서 흔히 발생할 수 있는 오류는 어떤 것이 있나요?</summary>
 
 ```
+배열 크기 0 이하 - NegativeArraySizeException
+크기와 초기값 동시 지정 - 컴파일 에러
+초기화X(static 제외) - 컴파일 에러
 ```
 </details>
 
@@ -141,6 +149,8 @@ String pool에서 효율적인 관리, 스레드 안전성 보장의 장점 / �
 <summary>&nbsp;18. 배열을 사용할 때 발생할 수 있는 ArrayIndexOutOfBoundsException과 NullPointerException의 차이점은 무엇인가요?</summary>
 
 ```
+ArrayIndexOutOfBoundsException: 인덱스 범위, 배열 존재
+NullPointerException: null 참조, 배열 존재X
 ```
 </details>
 
@@ -148,6 +158,8 @@ String pool에서 효율적인 관리, 스레드 안전성 보장의 장점 / �
 <summary>&nbsp;19. 깊은 복사와 얕은 복사의 차이점에 대해서 설명해주세요.</summary>
 
 ```
+깊은 복사: 실제값 복사, 새 객체 생성, System.arraycopy(), clone()
+얕은 복사: 주소값 복사, 같은 객체 참조
 ```
 </details>
 
@@ -155,6 +167,8 @@ String pool에서 효율적인 관리, 스레드 안전성 보장의 장점 / �
 <summary>&nbsp;20. for-each 문의 장단점에 대해 설명해 주세요.</summary>
 
 ```
+장점: 가독성, 순회
+단점: 인덱스 접근 불가, 역순 순회 불가
 ```
 </details>
 
