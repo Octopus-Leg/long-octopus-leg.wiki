@@ -141,7 +141,7 @@ StringBuilder: StringBuffer와 동일, synchronized(X), 단일스레드
 ```
 배열 크기 0 이하 - NegativeArraySizeException
 크기와 초기값 동시 지정 - 컴파일 에러
-초기화X(static 제외) - 컴파일 에러
+초기화X(static 제외) - NullPointerException
 ```
 </details>
 
