@@ -176,6 +176,7 @@ NullPointerException: null 참조, 배열 존재X
 <summary>&nbsp;21. Enum의 특징에 대해 설명해주세요.</summary>
 
 ```
+상수들의 집합, 예시(요일, 배송상태), 컴파일 타임에 체크, 메서드나 필드 추가 가능
 ```
 </details>
 
@@ -183,6 +184,7 @@ NullPointerException: null 참조, 배열 존재X
 <summary>&nbsp;22. String str1 = new String("Hello").intern(); 의 메모리 할당 과정을 설명해주세요.</summary>
 
 ```
+new String("Hello")로 힙에 새 객체 생성, intern() 호출 시 문자열 풀에 같은 값이 있는지 확인. 없으면 풀에 추가 있으면 풀의 참조 반환
 ```
 </details>
 
@@ -190,6 +192,7 @@ NullPointerException: null 참조, 배열 존재X
 <summary>&nbsp;23. main() 메소드의 (String[] args) 매개변수의 용도는 무엇인지 설명해주세요.</summary>
 
 ```
+터미널 등에서 프로그램을 실행할 때 전달하는 인수들을 받음
 ```
 </details>
 
@@ -197,6 +200,8 @@ NullPointerException: null 참조, 배열 존재X
 <summary>&nbsp;24. ArrayList와 LinkedList의 차이점에 대해 설명해주세요.</summary>
 
 ```
+ArrayList : 빠른 검색(O(1)) , 삽입 삭제 (O(n))
+LinkedList : 느린 검색(순회해야 함)(O(n)), 삽입 삭제 (O(1))
 ```
 </details>
 
@@ -204,6 +209,7 @@ NullPointerException: null 참조, 배열 존재X
 <summary>&nbsp;25. synchronized에 대해 설명해주세요.</summary>
 
 ```
+멀티스레드 환경, 공유 자원에 대한 동시 접근 제어, 한 번에 하나의 스레드만 접근 가능, 무결성 보장, 성능은 down
 ```
 </details>
 
@@ -211,6 +217,7 @@ NullPointerException: null 참조, 배열 존재X
 <summary>&nbsp;26. 오버로딩과 오버라이딩에 대해 설명해주세요.</summary>
 
 ```
+오버로딩 - 메서드 이름 동일, 매개변수 달라야 함(개수나 타입) / 오버라이드 - 상속 받은 메서드를 재정의(이름, 매개변수 반환타입) 동일
 ```
 </details>
 </details>
