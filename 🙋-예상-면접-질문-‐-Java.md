@@ -329,7 +329,7 @@ final - 객체마다 다를 수 있음. 한번 설정되면 안 바뀜.
 <summary>&nbsp;13. import 문의 역할은 무엇이며, import java.util.*;와 import java.util.Date;의 차이를 설명해주세요.</summary>
 
 ```
-네임스페이스 단축(전체 경로 X), 와일드 카드
+네임스페이스 단축(전체 경로 X), 와일드 카드, 명시적(일반적으로 명시적으로 사용하는 것이 좋음.)
 ```
 </details>
 
