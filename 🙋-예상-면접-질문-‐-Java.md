@@ -313,7 +313,7 @@ final - 객체마다 다를 수 있음. 한번 설정되면 안 바뀜.
 <summary>&nbsp;11. Getter와 Setter 메소드에 대해 설명해주세요.</summary>
 
 ```
-캡슐화, 데이터 은닉, 접근 제어
+캡슐화, 데이터 은닉, 접근 제어, private, 객체 지향
 ```
 </details>
 
@@ -321,7 +321,7 @@ final - 객체마다 다를 수 있음. 한번 설정되면 안 바뀜.
 <summary>&nbsp;12. 싱글톤 패턴에 대해 설명해주세요.</summary>
 
 ```
-인스턴스 하나, 전역 접근, Lazy/Eager 초기화. 스레드 안정성
+인스턴스 하나, 전역 접근, Lazy/Eager 초기화, 스레드 안정성
 ```
 </details>
 
