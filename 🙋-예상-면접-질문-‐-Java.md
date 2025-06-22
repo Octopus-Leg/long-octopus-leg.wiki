@@ -288,6 +288,7 @@ Java 예시: String, Wrapper 클래스 (Integer, Long), LocalDate, LocalDateTime
 <summary>&nbsp;8. 불변 객체나 final을 굳이 사용해야 하는 이유가 있을까요?</summary>
 
 ```
+스레드 안정성(멀티스레드 환경)
 ```
 </details>
 
@@ -295,6 +296,8 @@ Java 예시: String, Wrapper 클래스 (Integer, Long), LocalDate, LocalDateTime
 <summary>&nbsp;9. 상수와 final 필드의 차이점은 무엇인가요? 각각 어떤 경우에 사용하나요?</summary>
 
 ```
+상수 - static final, 클래스 레벨에서 공유, 네이밍 규칙
+final - 객체마다 다를 수 있음. 한번 설정되면 안 바뀜.
 ```
 </details>
 
@@ -302,6 +305,7 @@ Java 예시: String, Wrapper 클래스 (Integer, Long), LocalDate, LocalDateTime
 <summary>&nbsp;10. 자바에서 패키지를 사용하는 이유와 장점에 대해 설명해주세요.</summary>
 
 ```
+모듈화, 접근 제어, 클래스 분류, 이름 충돌 방지
 ```
 </details>
 
@@ -309,6 +313,7 @@ Java 예시: String, Wrapper 클래스 (Integer, Long), LocalDate, LocalDateTime
 <summary>&nbsp;11. Getter와 Setter 메소드에 대해 설명해주세요.</summary>
 
 ```
+캡슐화, 데이터 은닉, 접근 제어
 ```
 </details>
 
@@ -316,6 +321,7 @@ Java 예시: String, Wrapper 클래스 (Integer, Long), LocalDate, LocalDateTime
 <summary>&nbsp;12. 싱글톤 패턴에 대해 설명해주세요.</summary>
 
 ```
+인스턴스 하나, 전역 접근, Lazy/Eager 초기화. 스레드 안정성
 ```
 </details>
 
@@ -323,6 +329,7 @@ Java 예시: String, Wrapper 클래스 (Integer, Long), LocalDate, LocalDateTime
 <summary>&nbsp;13. import 문의 역할은 무엇이며, import java.util.*;와 import java.util.Date;의 차이를 설명해주세요.</summary>
 
 ```
+네임스페이스 단축(전체 경로 X), 와일드 카드
 ```
 </details>
 
@@ -330,6 +337,11 @@ Java 예시: String, Wrapper 클래스 (Integer, Long), LocalDate, LocalDateTime
 <summary>&nbsp;14. 접근 제한자(Access Modifier)에 대해 설명해주세요.</summary>
 
 ```
+클래스, 메소드, 변수의 접근 범위 제한
+public - 어디서든 접근 가능
+protected - 같은 패키지나 상속받은 클래스
+default - 같은 패키지
+private - 같은 클래스
 ```
 </details>
 
