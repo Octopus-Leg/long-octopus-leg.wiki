@@ -349,6 +349,8 @@ private - 같은 클래스
 <summary>&nbsp;15. default 접근 제한자와 protected 접근 제한자 사이의 차이점은 무엇인가요?</summary>
 
 ```
+default: 같은 패키지
+protected: 같은 패키지 + 상속
 ```
 </details>
 
@@ -356,6 +358,8 @@ private - 같은 클래스
 <summary>&nbsp;16. 클래스와 객체의 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
+클래스: 추상적 개념, 메모리 할당X
+객체: 인스턴스, 메모리 할당O
 ```
 </details>
 
@@ -363,6 +367,7 @@ private - 같은 클래스
 <summary>&nbsp;17. 객체지향 프로그래밍의 특징 4가지에 대해 설명해주세요.</summary>
 
 ```
+캡슐화, 상속, 다형성, 추상화
 ```
 </details>
 
@@ -370,6 +375,7 @@ private - 같은 클래스
 <summary>&nbsp;18. 객체지향 프로그래밍의 5대 원칙에 대해 설명해주세요.</summary>
 
 ```
+SOLID 원칙
 ```
 </details>
 
