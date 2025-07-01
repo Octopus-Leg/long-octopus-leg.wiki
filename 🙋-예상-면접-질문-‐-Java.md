@@ -452,7 +452,7 @@ isPresent(), orElse(), map() 등 메소드 제공
 <summary>&nbsp;27. Optional은 java8에 도입되었습니다. 이외에 java8의 특징에 대해 설명해주세요.</summary>
 
 ```
-스트림, 람다, 함수형 프로그래밍
+스트림, 람다, 함수형 인터페이스
 디폴드 메소드, 날짜/시간
 ```
 </details>
