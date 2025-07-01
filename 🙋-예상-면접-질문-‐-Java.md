@@ -383,6 +383,7 @@ SOLID 원칙
 <summary>&nbsp;19. Java의 main() 메소드가 static인 이유에 대해 설명해주세요.</summary>
 
 ```
+JVM, 객체 생성 전 호출
 ```
 </details>
 
@@ -390,6 +391,8 @@ SOLID 원칙
 <summary>&nbsp;20. 생성자의 특징과 용도는 무엇인지 설명해주세요.</summary>
 
 ```
+특징: 클래스와 동일한 이름, 리턴 타입 없음, 객체 생성 시 자동 호출, 오버로딩
+용도: 객체 생성 및 초기화
 ```
 </details>
 
@@ -397,6 +400,7 @@ SOLID 원칙
 <summary>&nbsp;21. new 연산자는 어떤 역할을 하는지 설명해주세요.</summary>
 
 ```
+힙 영역에 메모리 할당, 생성자 호출, 참조 값 반환
 ```
 </details>
 
