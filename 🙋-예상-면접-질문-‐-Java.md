@@ -466,6 +466,7 @@ isPresent(), orElse(), map() 등 메소드 제공
 <summary>&nbsp;1. 상속은 무엇이고, 왜 사용하는지 설명해주세요.</summary>
 
 ```
+extends, 코드 재사용, 다형성
 ```
 </details>
 
@@ -473,6 +474,7 @@ isPresent(), orElse(), map() 등 메소드 제공
 <summary>&nbsp;2. 자바에서 클래스는 다중 상속을 지원하는지 설명해주세요.</summary>
 
 ```
+단일 상속, 다이아몬드 문제, 인터페이스 다중 구현
 ```
 </details>
 
@@ -480,6 +482,7 @@ isPresent(), orElse(), map() 등 메소드 제공
 <summary>&nbsp;3. 인터페이스에도 동일한 메소드가 상속되지 않나요?</summary>
 
 ```
+default 메서드, 메소드 충돌, 재정의(Override)
 ```
 </details>
 
@@ -487,6 +490,7 @@ isPresent(), orElse(), map() 등 메소드 제공
 <summary>&nbsp;4. 자식 클래스에서 부모 클래스의 생성자는 어떻게 호출하는지 설명해주세요.</summary>
 
 ```
+super()
 ```
 </details>
 
@@ -494,6 +498,7 @@ isPresent(), orElse(), map() 등 메소드 제공
 <summary>&nbsp;5. 부모 클래스에 기본 생성자가 없다면 어떻게 해야 하는지 설명해주세요.</summary>
 
 ```
+부모 클래스에 기본 생성자 추가, super(매개변수)로 생성자 명시적 호출
 ```
 </details>
 
@@ -501,6 +506,8 @@ isPresent(), orElse(), map() 등 메소드 제공
 <summary>&nbsp;6. 오버라이딩과 오버로딩의 차이점에 대해 설명해주세요.</summary>
 
 ```
+오버라이딩: 재정의, 상속, 런타임
+오버로딩: 중복 정의, 매개변수, 컴파일타임
 ```
 </details>
 
