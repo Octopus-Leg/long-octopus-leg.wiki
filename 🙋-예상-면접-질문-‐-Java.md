@@ -592,6 +592,7 @@ public 보다는 제한적, default 보다 넓음 -> 외부에 완전히 공개 
 <summary>&nbsp;16. Field Polymorphism과 Parameter Polymorphism의 차이를 설명해주세요.</summary>
 
 ```
+필드 다형성, 매개변수 다형성
 ```
 </details>
 
@@ -599,6 +600,7 @@ public 보다는 제한적, default 보다 넓음 -> 외부에 완전히 공개 
 <summary>&nbsp;17. 상속을 구현하기 위해 필요한 기능을 설명해주세요.</summary>
 
 ```
+extends 키워드, 메서드 오버라이딩, super 키워드, 접근 제어자, final 키워드
 ```
 </details>
 
