@@ -608,6 +608,7 @@ extends 키워드, 메서드 오버라이딩, super 키워드, 접근 제어자,
 <summary>&nbsp;18. instanceof 연산자의 역할에 대해 설명해주세요.</summary>
 
 ```
+타입 확인, 다운캐스팅, ClassCastException
 ```
 </details>
 
@@ -615,6 +616,7 @@ extends 키워드, 메서드 오버라이딩, super 키워드, 접근 제어자,
 <summary>&nbsp;19. 객체의 타입을 확인하는 것은 어떤 상황에 필요한지 설명해주세요.</summary>
 
 ```
+다운캐스팅, 자식 클래스 고유 멤버 사용
 ```
 </details>
 
