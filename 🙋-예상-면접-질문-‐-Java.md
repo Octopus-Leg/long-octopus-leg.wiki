@@ -558,8 +558,8 @@ public 보다는 제한적, default 보다 넓음 -> 외부에 완전히 공개 
 <summary>&nbsp;12. 자동 타입 변환과 강제 타입 변환에 대해 설명해주세요.</summary>
 
 ```
-자동 타입 변환 - 업 캐스팅 / 자식 객체를 부모 타입으로 변환 다형성 구현 가능. ex) Animal animal = new Dog();
-강제 타입 변환 - 다운 캐스팅 / 부모 타입을 자식 타입으로 변환하는 것, 원래 자식 객체였던 경우만 가능, 아니면 ClassCastException 발생. 안전한 다운 캐스팅을 위해 instanceof 검사하면 런타임 에러 방지 
+자동 타입 변환 - 업 캐스팅 / 자식 객체를 부모 타입으로 변환. 다형성 구현 가능. ex) Animal animal = new Dog();
+강제 타입 변환 - 다운 캐스팅 / 부모 타입을 자식 타입으로 변환. 원래 자식 객체였던 경우만 가능, 아니면 ClassCastException 발생. 안전한 다운 캐스팅을 위해 instanceof 검사하면 런타임 에러 방지.
 ```
 </details>
 
