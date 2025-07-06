@@ -515,6 +515,7 @@ super()
 <summary>&nbsp;7. @Override 어노테이션의 역할이 무엇인지 설명해주세요.</summary>
 
 ```
+메서드를 재정의한다는 것을 명시적으로 알려줌, 컴파일 타임 검사(컴파일 에러 발생시켜 실수 방지), 가독성
 ```
 </details>
 
@@ -522,6 +523,7 @@ super()
 <summary>&nbsp;8. 자식 메소드 내에서 부모 메소드는 어떻게 호출하는지 설명해주세요.</summary>
 
 ```
+super.메서드명() 형태로 사용, 부모 클래스의 원래 구현을 활용하면서 추가 기능 구현, 재사용, 중복 방지
 ```
 </details>
 
@@ -529,6 +531,8 @@ super()
 <summary>&nbsp;9. final 메소드와 final 클래스에 대해 설명해주세요.</summary>
 
 ```
+final 메소드 - 자식 클래스에서 오버라이딩 X, 동작 보장
+final 클래스 - 다른 클래스가 상속 X, String, Integer 등의 래퍼 클래스, 불변성 보장, 안정성 제공
 ```
 </details>
 
@@ -536,6 +540,9 @@ super()
 <summary>&nbsp;10. protected 접근 제한자에 대해 설명해주세요.</summary>
 
 ```
+같은 패키지, 다른 패키지는 상속한 자식 클래스에서 접근 가능
+public 보다는 제한적, default 보다 넓음 -> 외부에 완전히 공개 X 상속 받은 클래스에서는 사용 가능
+캡슐화, 확장 가능성
 ```
 </details>
 
@@ -543,6 +550,7 @@ super()
 <summary>&nbsp;11. 다른 패키지에 있는 자식 클래스가 부모 클래스의 protected 멤버에 접근할 때는 어떻게 해야 하는지 설명해주세요.</summary>
 
 ```
+상속 관계에서만 접근 가능. super 사용
 ```
 </details>
 
@@ -550,6 +558,9 @@ super()
 <summary>&nbsp;12. 자동 타입 변환과 강제 타입 변환에 대해 설명해주세요.</summary>
 
 ```
+자동 타입 변환 - 업 캐스팅 / 자식 객체를 부모 타입으로 변환 다형성 구현 가능.
+Animal animal = new Dog();
+강제 타입 변환 - 다운 캐스팅 / 부모 타입을 자식 타입으로 변환하는 것, 원래 자식 객체였던 경우만 가능, 아니면 ClassCastException 발생. 안전한 다운 캐스팅을 위해 instanceof 검사하면 런타임 에러 방지 
 ```
 </details>
 
