@@ -567,6 +567,8 @@ public 보다는 제한적, default 보다 넓음 -> 외부에 완전히 공개 
 <summary>&nbsp;13. 추상 클래스와 인터페이스의 차이점에 대해 설명해주세요.</summary>
 
 ```
+추상 클래스: extends 키워드, 단일 상속, 생성자O
+인터페이스: implements 키워드, 다중 상속, 생성자X 
 ```
 </details>
 
@@ -574,6 +576,7 @@ public 보다는 제한적, default 보다 넓음 -> 외부에 완전히 공개 
 <summary>&nbsp;14. 다형성(Polymorphism)이 무엇인지 설명해주세요.</summary>
 
 ```
+메서드 오버라이딩, 객체 참조
 ```
 </details>
 
@@ -581,6 +584,7 @@ public 보다는 제한적, default 보다 넓음 -> 외부에 완전히 공개 
 <summary>&nbsp;15. 다형성이 객체지향 프로그래밍에서 왜 중요한지 설명해주세요.</summary>
 
 ```
+유연성, 확장성, 개방-폐쇄 원칙, 결합도 감소
 ```
 </details>
 
