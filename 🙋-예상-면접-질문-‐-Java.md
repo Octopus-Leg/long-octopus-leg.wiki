@@ -624,6 +624,8 @@ extends 키워드, 메서드 오버라이딩, super 키워드, 접근 제어자,
 <summary>&nbsp;20. instanceof 연산자를 사용하는 방법 이외에 객체 타입을 확인할 방법을 설명해주세요.</summary>
 
 ```
+getClass()
+getClass() - 실제 클래스 타입을 정확히 비교, instanceof - 상속 관계를 포함한 넓은 범위의 객체 타입 비교
 ```
 </details>
 
@@ -631,6 +633,7 @@ extends 키워드, 메서드 오버라이딩, super 키워드, 접근 제어자,
 <summary>&nbsp;21. 추상 클래스(Abstract Class)와 실체 클래스(Concrete Class)의 차이를 설명해주세요.</summary>
 
 ```
+abstract 키워드, 추상 메소드, 인스턴스화
 ```
 </details>
 
@@ -638,6 +641,7 @@ extends 키워드, 메서드 오버라이딩, super 키워드, 접근 제어자,
 <summary>&nbsp;22. 추상 메소드란 무엇이며, 자식 클래스에서 어떻게 사용되는지 설명해주세요.</summary>
 
 ```
+abstract 키워드, 메소드 시그니처, 구현 강제, 오바라이딩
 ```
 </details>
 
@@ -645,6 +649,7 @@ extends 키워드, 메서드 오버라이딩, super 키워드, 접근 제어자,
 <summary>&nbsp;23. 추상 클래스가 객체를 직접 생성할 수 없는 이유를 설명해주세요.</summary>
 
 ```
+불완전한 구현(추상 메서드) -> 인스턴스화 제한
 ```
 </details>
 
@@ -652,6 +657,7 @@ extends 키워드, 메서드 오버라이딩, super 키워드, 접근 제어자,
 <summary>&nbsp;24. 봉인된 클래스(Sealed Class)에 대해서 설명해주세요.</summary>
 
 ```
+sealed, permits, 상속 제한, Java 17
 ```
 </details>
 
@@ -659,6 +665,7 @@ extends 키워드, 메서드 오버라이딩, super 키워드, 접근 제어자,
 <summary>&nbsp;25. 봉인된 클래스에서 자식 클래스는 어떤 키워드로 선언할 수 있는지 설명해주세요.</summary>
 
 ```
+final, sealed, non-sealed
 ```
 </details>
 
@@ -666,6 +673,9 @@ extends 키워드, 메서드 오버라이딩, super 키워드, 접근 제어자,
 <summary>&nbsp;26. Java에서 봉인된 클래스가 도입되기 전에는 어떻게 상속 제한을 구현했는지 설명해주세요.</summary>
 
 ```
+final 클래스 : 클래스를 상속하지 못하게 함.
+private 생성자
+접근 제어자 : 같은 패키지 내에서만 상속하게
 ```
 </details>
 </details>
