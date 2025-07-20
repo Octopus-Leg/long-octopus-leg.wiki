@@ -686,6 +686,7 @@ private 생성자
 <summary>&nbsp;1. 인터페이스가 무엇인지 설명해주세요.</summary>
 
 ```
+`interface`, `implements`, 다중 상속 가능, 추상 메소드
 ```
 </details>
 
@@ -693,6 +694,7 @@ private 생성자
 <summary>&nbsp;2. 인터페이스를 사용하는 이유를 설명해주세요.</summary>
 
 ```
+클래스의 다중 상속 한계, 다형성, 느슨한 결합
 ```
 </details>
 
@@ -700,6 +702,8 @@ private 생성자
 <summary>&nbsp;3. 다형성을 구현하기 위해 인터페이스와 추상 클래스 중 어떤 것을 선호하시나요? 그 이유는 무엇인가요?</summary>
 
 ```
+인터페이스: 다중 상속, 낮은 결합도
+추상 클래스: 공통 상태(필드) 공유, 높은 응집도
 ```
 </details>
 
@@ -707,6 +711,7 @@ private 생성자
 <summary>&nbsp;4. Java에서 인터페이스를 어떻게 선언하는지 설명해주세요.</summary>
 
 ```
+interface 키워드, 상수 필드, 추상메소드, default 메소드(자바8 이후), static 메소드(자바8 이후), private 메소드(자바9 이후)
 ```
 </details>
 
@@ -714,6 +719,7 @@ private 생성자
 <summary>&nbsp;5. implements 키워드의 역할은 무엇인지 설명해주세요.</summary>
 
 ```
+인터페이스 구현, 메소드 재정의(오버라이딩), 구현 강제, 다중 구현
 ```
 </details>
 
