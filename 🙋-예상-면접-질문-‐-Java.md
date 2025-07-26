@@ -772,6 +772,7 @@ abstract, 시그니처만 정의, 구현부 없음, 오버라이딩 강제
 <summary>&nbsp;11. 디폴트 메소드가 기존 Java 인터페이스와 어떻게 다른가요?</summary>
 
 ```
+구현부, 오버라이딩X, 하위 호환성 유지
 ```
 </details>
 
@@ -779,6 +780,7 @@ abstract, 시그니처만 정의, 구현부 없음, 오버라이딩 강제
 <summary>&nbsp;12. 정적 메소드가 무엇인지 설명해주세요.</summary>
 
 ```
+static 키워드, 클래스 레벨, 객체 생성X, 클래스명.메소드명()
 ```
 </details>
 
@@ -786,6 +788,7 @@ abstract, 시그니처만 정의, 구현부 없음, 오버라이딩 강제
 <summary>&nbsp;13. 인터페이스의 정적 메소드와 클래스의 정적 메소드의 차이는 무엇인가요?</summary>
 
 ```
+상속, 호출 방식
 ```
 </details>
 
@@ -793,6 +796,7 @@ abstract, 시그니처만 정의, 구현부 없음, 오버라이딩 강제
 <summary>&nbsp;14. 인터페이스에서 정적 메소드를 사용하는 경우를 예로 들어 설명해주세요.</summary>
 
 ```
+팩토리 메소드, 유틸리티 메소드, Comparator, CharSequence
 ```
 </details>
 
@@ -800,6 +804,7 @@ abstract, 시그니처만 정의, 구현부 없음, 오버라이딩 강제
 <summary>&nbsp;15. private 메소드가 무엇인지 설명해주세요.</summary>
 
 ```
+Java 9, private 접근 제어자, 내부 접근
 ```
 </details>
 
@@ -807,6 +812,7 @@ abstract, 시그니처만 정의, 구현부 없음, 오버라이딩 강제
 <summary>&nbsp;16. 인터페이스에서 private 메소드를 사용하는 이유는 무엇인가요?</summary>
 
 ```
+코드 중복 제거, 캡슐화, 가독성 향상, 내부 구현 은닉
 ```
 </details>
 
