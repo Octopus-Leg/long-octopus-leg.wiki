@@ -857,7 +857,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;21. instanceof 사용을 지양해야 하는 이유에 대해 설명해주세요.</summary>
 
 ```
-다형성 활용 X, 유지보수성 저하
+캡슐화 원칙 위배, 다형성 활용X - 타입별로 분기, 유지보수성 저하
 ```
 </details>
 </details>
