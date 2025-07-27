@@ -820,6 +820,8 @@ Java 9, private 접근 제어자, 내부 접근
 <summary>&nbsp;17. 인터페이스의 private 메소드와 private 정적 메소드의 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
+private - 인스턴스 컨텍스트에서 동작 -> 디폴트 메소드에서만 호출가능
+private static - 정적 메소드에서 호출 가능 + 독립적 유틸리티성
 ```
 </details>
 
@@ -827,6 +829,10 @@ Java 9, private 접근 제어자, 내부 접근
 <summary>&nbsp;18. 인터페이스 상속과 구현에 대해 설명해주세요.</summary>
 
 ```
+다중 구현 가능
+인터페이스끼리도 extends로 상속 가능(상위 인터페이스의 모든 추상 메소드를 포함)
+인터페이스를 구현하는 클래스는 모든 추상 메소드를 구현해야 함. 디폴트 메소드는 선택적 오버라이딩 가능.
+
 ```
 </details>
 
@@ -834,6 +840,9 @@ Java 9, private 접근 제어자, 내부 접근
 <summary>&nbsp;19. 인터페이스 다형성에 대해 설명해주세요.</summary>
 
 ```
+같은 인터페이스 타입 -> 서로 다른 구현체
+같은 메소드를 호출해도 각 구현체마다의 방식으로 동작하게 됨.
+유연성, 확장성
 ```
 </details>
 
@@ -841,6 +850,7 @@ Java 9, private 접근 제어자, 내부 접근
 <summary>&nbsp;20. Java에서 sealed 클래스와 sealed 인터페이스를 상속받을 때, 하위 클래스와 인터페이스를 선언하는 방식에 대해 설명해주세요.</summary>
 
 ```
+
 ```
 </details>
 
@@ -848,6 +858,7 @@ Java 9, private 접근 제어자, 내부 접근
 <summary>&nbsp;21. instanceof 사용을 지양해야 하는 이유에 대해 설명해주세요.</summary>
 
 ```
+다형성 활용 X, 유지보수성 저하
 ```
 </details>
 </details>
