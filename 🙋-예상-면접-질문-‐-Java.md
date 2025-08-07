@@ -868,6 +868,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;1. 중첩 클래스가 무엇이고, 어떤 경우에 사용하나요?</summary>
 
 ```
+캡슐화, 논리적 그룹화, 헬퍼 클래스
 ```
 </details>
 
@@ -875,6 +876,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;2. 중첩 클래스의 종류와 각각의 특징에 대해 설명해주세요.</summary>
 
 ```
+인스턴스 멤버, 정적 멤버, 로컬 클래스, 익명 클래스
 ```
 </details>
 
@@ -882,6 +884,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;3. 로컬 클래스와 익명 클래스의 차이점은 무엇인가요?</summary>
 
 ```
+이름, 재사용성, 생성자
 ```
 </details>
 
@@ -889,6 +892,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;4. 인스턴스 멤버 클래스를 사용하는 이유는 무엇인가요?</summary>
 
 ```
+외부 클래스, 멤버 접근, 응집도
 ```
 </details>
 
@@ -896,6 +900,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;5. 인스턴스 멤버 클래스와 정적 멤버 클래스의 차이점을 설명해주세요.</summary>
 
 ```
+인스턴스 종속성, static 독립성, 접근 범위: 인스턴스 멤버 vs 정적 멤버
 ```
 </details>
 
@@ -903,6 +908,8 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;6. 정적 멤버 클래스를 사용할 때의 장단점은 무엇인가요?</summary>
 
 ```
+장점: 메모리 누수 방지, 독립성
+단점: 접근 제한
 ```
 </details>
 
