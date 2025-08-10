@@ -917,6 +917,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;7. 로컬 클래스를 사용하는 이유는 무엇인가요?</summary>
 
 ```
+메소드 범위 제한, 로컬 변수 접근, 캡슐화
 ```
 </details>
 
@@ -924,6 +925,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;8. 메소드 내부에서 로컬 클래스를 선언했을 때의 장단점은 무엇인가요?</summary>
 
 ```
+캡슐화, 응집도, 재사용성 제한
 ```
 </details>
 
@@ -931,6 +933,8 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;9. 인스턴스 멤버 클래스와 정적 멤버 클래스에서 바깥 클래스의 멤버에 접근하는 방식의 차이점을 설명해주세요.</summary>
 
 ```
+- 인스턴스 멤버 클래스: 바깥 클래스의 모든 멤버(인스턴스, 정적 모두) 접근 가능
+- 정적 멤버 클래스: 바깥 클래스의 정적 멤버만 접근 가능
 ```
 </details>
 
@@ -938,6 +942,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;10. 중첩 클래스에서 바깥 클래스의 인스턴스를 참조하려면 어떻게 해야 하나요?</summary>
 
 ```
+바깥클래스명.this, 명시적 참조
 ```
 </details>
 
@@ -945,6 +950,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;11. 클래스 내부에 인터페이스를 중첩하여 선언하는 이유는 무엇인가요?</summary>
 
 ```
+논리적 그룹핑, 캡슐화, 관련성
 ```
 </details>
 
@@ -952,6 +958,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;12. 익명 객체를 사용하는 이유가 무엇인지 설명해주세요.</summary>
 
 ```
+일회성 사용, 즉석 생성, 이벤트 처리, 콜백
 ```
 </details>
 
@@ -959,6 +966,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;13. 익명 객체 내에서 'this' 키워드는 어떤 객체를 참조하나요?</summary>
 
 ```
+익명 객체 자신, 바깥클래스명.this
 ```
 </details>
 </details>
