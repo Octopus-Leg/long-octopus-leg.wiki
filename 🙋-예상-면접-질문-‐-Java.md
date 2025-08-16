@@ -977,6 +977,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;1. 자바 라이브러리가 무엇인지 설명해주세요.</summary>
 
 ```
+JAR 파일, 재사용성, 표준 라이브러리, 외부 라이브러리
 ```
 </details>
 
@@ -984,6 +985,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;2. 모듈에 대해 설명해주세요.</summary>
 
 ```
+Java 9, module-info.java, 캡슐화, 의존성 관리
 ```
 </details>
 
@@ -991,6 +993,9 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;3. 모듈 기술자(module-info.java)에 기술되는 키워드인 `exports, requires, transitive`에 대해 설명해주세요.</summary>
 
 ```
+exports: 패키지 외부 공개
+requires: 모듈 의존성 선언
+transitive: 의존성 전이
 ```
 </details>
 
@@ -998,6 +1003,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;4. 집합 모듈에 대해 설명해주세요.</summary>
 
 ```
+requires transitive, java.se
 ```
 </details>
 
@@ -1005,6 +1011,9 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;5. `open, opens`에 대해 설명해주세요.</summary>
 
 ```
+리플렉션, 캡슐화
+open: 모듈 전체를 리플렉션에 개방
+opens: 특정 패키지를 리플렉션에 개방
 ```
 </details>
 
@@ -1012,6 +1021,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;6. 작은 사이즈의 자바 실행환경이 필요한 경우에 대해 설명해주세요.</summary>
 
 ```
+마이크로서비스 환경, IoT 디바이스, 모바일 애플리케이션, 클라우드 환경
 ```
 </details>
 
@@ -1019,6 +1029,7 @@ final(인터페이스x)/sealed/non-sealed
 <summary>&nbsp;7. java.base 모듈에는 어떤 패키지가 있는지 설명해주세요.</summary>
 
 ```
+java.lang, java.util, java.io 등
 ```
 </details>
 </details>
