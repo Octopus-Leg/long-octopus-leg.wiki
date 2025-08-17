@@ -1039,6 +1039,9 @@ java.lang, java.util, java.io 등
 <summary>&nbsp;1. 자바에서 예외란 무엇이며, 에러와는 어떻게 다른지 설명해주세요.</summary>
 
 ```
+에러 : 애플리케이션에서 처리하기 어려운 문제(ex.메모리부족)
+예외 : 처리할 수 있는 문제
+예외(Exception)와 에러(Error)는 Throwable을 상속 받음.
 ```
 </details>
 
@@ -1046,6 +1049,8 @@ java.lang, java.util, java.io 등
 <summary>&nbsp;2. 일반 예외와 실행 예외의 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
+일반 예외(checked) - 컴파일 시점에 처리해야 하는 예외, IOException, SQLException, try-catch나 throws 강제
+실행 예외(unchecked) - 런타임에 발생하는 예외, RuntimeException
 ```
 </details>
 
@@ -1053,6 +1058,8 @@ java.lang, java.util, java.io 등
 <summary>&nbsp;3. try-catch-finally 블록의 실행 순서를 설명해주세요.</summary>
 
 ```
+try 블록 실행, 예외 발생하면 catch 블록, 발생하지 않으면 catch 블록 건너뜀.
+finally 블록은 무조건 실행됨(return문이 있어도)
 ```
 </details>
 
@@ -1060,6 +1067,7 @@ java.lang, java.util, java.io 등
 <summary>&nbsp;4. try-with-resource 구문은 무엇이며 어떤 장점이 있는지 설명해주세요.</summary>
 
 ```
+try문이 끝날 때 자동으로 close()호출, 자동 리소스 관리, 메모리 누수 방지
 ```
 </details>
 
@@ -1067,6 +1075,8 @@ java.lang, java.util, java.io 등
 <summary>&nbsp;5. 예외처리에서 `throws`와 `throw`의 차이점을 설명해주세요.</summary>
 
 ```
+throw - 예외를 발생시키는 키워드
+throws - 이러한 예외를 던질 수 있다고 알려주는 키워드
 ```
 </details>
 
@@ -1074,6 +1084,7 @@ java.lang, java.util, java.io 등
 <summary>&nbsp;6. 사용자 정의 예외를 만드는 이유와 방법을 설명해주세요.</summary>
 
 ```
+Exception 상속, 비즈니스 로직에 특화된 예외를 표현하기 위해서
 ```
 </details>
 </details>
