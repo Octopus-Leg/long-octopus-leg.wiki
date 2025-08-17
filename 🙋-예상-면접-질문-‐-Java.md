@@ -1040,7 +1040,7 @@ java.lang, java.util, java.io 등
 
 ```
 에러 : 애플리케이션에서 처리하기 어려운 문제(ex.메모리부족)
-예외 : 처리할 수 있는 문제
+예외 : 처리할 수 있는 문제, try-catch
 예외(Exception)와 에러(Error)는 Throwable을 상속 받음.
 ```
 </details>
@@ -1050,7 +1050,7 @@ java.lang, java.util, java.io 등
 
 ```
 일반 예외(checked) - 컴파일 시점에 처리해야 하는 예외, IOException, SQLException, try-catch나 throws 강제
-실행 예외(unchecked) - 런타임에 발생하는 예외, RuntimeException
+실행 예외(unchecked) - 런타임에 발생하는 예외, RuntimeException(NullPointerException, ArrayIndexOutOfBoundsException)
 ```
 </details>
 
