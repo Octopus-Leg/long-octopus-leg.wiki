@@ -1095,6 +1095,7 @@ Exception 상속, 비즈니스 로직에 특화된 예외를 표현하기 위해
 <summary>&nbsp;1. 제네릭이 무엇인지, 왜 쓰는지 설명해주세요.</summary>
 
 ```
+타입 파라미터, 컴파일 시점 타입 안정성, ClassCastException 방지
 ```
 </details>
 
@@ -1102,6 +1103,7 @@ Exception 상속, 비즈니스 로직에 특화된 예외를 표현하기 위해
 <summary>&nbsp;2. 제네릭을 사용하지 않고 Object 타입으로만 처리할 경우에 어떤 문제가 발생할 수 있나요?</summary>
 
 ```
+ClassCastException, 명시적 형 변환, 오버헤드, 코드 가독성 저하
 ```
 </details>
 
@@ -1109,13 +1111,15 @@ Exception 상속, 비즈니스 로직에 특화된 예외를 표현하기 위해
 <summary>&nbsp;3. 제네릭 타입이란 무엇인지, 어떻게 사용하는지 설명해주세요.</summary>
 
 ```
+타입 파라미터, <T>, 구체적인 타입 지정
 ```
 </details>
 
 <details>
 <summary>&nbsp;4. 왜 외부에서 제네릭 타입을 사용할 때 타입 파라미터에 구체적인 타입을 지정해야 하나요?</summary>
 
-```
+```'
+컴파일 시점 타입 체크, 원시 타입(Raw Type), IDE 기능 활용
 ```
 </details>
 
@@ -1123,6 +1127,7 @@ Exception 상속, 비즈니스 로직에 특화된 예외를 표현하기 위해
 <summary>&nbsp;5. 제네릭 메소드(Generic Method)란 무엇인지 설명해주세요.</summary>
 
 ```
+반환 타입 앞 선언, 호출 시점에 타입 결정
 ```
 </details>
 
@@ -1130,6 +1135,7 @@ Exception 상속, 비즈니스 로직에 특화된 예외를 표현하기 위해
 <summary>&nbsp;6. 제한된 타입 파라미터(Bounded Type Parameter)가 무엇인지 설명해주세요.</summary>
 
 ```
+extends 키워드, 타입 제한, 메소드 호출 안정성
 ```
 </details>
 
