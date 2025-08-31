@@ -1143,7 +1143,7 @@ extends 키워드, 타입 제한, 메소드 호출 안정성
 <summary>&nbsp;7. 와일드카드 타입 파라미터(Wildcard Type Parameter)란 무엇인지, 어떻게 사용하는지 설명해주세요.</summary>
 
 ```
-?, ? extends T, ? super T, 유연성
+?, ? extends T, ? super T, 유연성, 불공변성 보완, PECS 원칙
 ```
 </details>
 
