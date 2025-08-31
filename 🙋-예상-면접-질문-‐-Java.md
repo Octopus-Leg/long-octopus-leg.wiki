@@ -1143,6 +1143,7 @@ extends 키워드, 타입 제한, 메소드 호출 안정성
 <summary>&nbsp;7. 와일드카드 타입 파라미터(Wildcard Type Parameter)란 무엇인지, 어떻게 사용하는지 설명해주세요.</summary>
 
 ```
+?, ? extends T, ? super T, 유연성
 ```
 </details>
 
@@ -1150,6 +1151,7 @@ extends 키워드, 타입 제한, 메소드 호출 안정성
 <summary>&nbsp;8. 제네릭의 불공변성에 대해 간단히 설명해주세요.</summary>
 
 ```
+타입 안정성, 상속 관계 차단
 ```
 </details>
 </details>
@@ -1157,9 +1159,10 @@ extends 키워드, 타입 제한, 메소드 호출 안정성
 <details>
 <summary><h3> 14 | 멀티 스레드 </h3></summary>
 <details>
-<summary>&nbsp;1. `synchronized`에 대해 아는 대로 말해주세요.</summary>
+<summary>&nbsp;1. synchronized에 대해 아는 대로 말해주세요.</summary>
 
 ```
+스레드 동기화 ,모니터 락, 임계 영역, 데이터 무결성
 ```
 </details>
 
@@ -1167,6 +1170,7 @@ extends 키워드, 타입 제한, 메소드 호출 안정성
 <summary>&nbsp;2. synchronized 메소드와 synchronized 블록의 차이점은 무엇인가요?</summary>
 
 ```
+락의 범위, 락 객체 선택, 성능 차이
 ```
 </details>
 
@@ -1174,6 +1178,7 @@ extends 키워드, 타입 제한, 메소드 호출 안정성
 <summary>&nbsp;3. 스레드를 안전하게 종료하는 방법에 대해서 설명해주세요.</summary>
 
 ```
+boolean 플래그, interrupt(),InterruptedException, stop() 사용 X, 협조적 중단
 ```
 </details>
 
@@ -1181,6 +1186,7 @@ extends 키워드, 타입 제한, 메소드 호출 안정성
 <summary>&nbsp;4. interrupt() 메소드는 스레드에 어떤 영향을 미치나요?</summary>
 
 ```
+중단 요청, 중단 플래그 설정, InterruptedException, isInterrupted(),  sleep(), wait(), join() 같은 블로킹 상태 -> 블로킹 상태 해제
 ```
 </details>
 
