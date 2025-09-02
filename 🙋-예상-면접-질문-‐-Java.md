@@ -1194,6 +1194,7 @@ boolean 플래그, interrupt(),InterruptedException, stop() 사용 X, 협조적 
 <summary>&nbsp;5. 데몬 스레드란 무엇이며, 어떤 경우에 사용하는지 설명해주세요.</summary>
 
 ```
+백그라운드, 보조 작업, JVM 자동 종료, 가비지 컬렉션(Garbage Collection)
 ```
 </details>
 
@@ -1201,6 +1202,7 @@ boolean 플래그, interrupt(),InterruptedException, stop() 사용 X, 협조적 
 <summary>&nbsp;6. 데몬 스레드와 일반 스레드의 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
+JVM 자동 종료, setDaemon(true)
 ```
 </details>
 
@@ -1208,6 +1210,7 @@ boolean 플래그, interrupt(),InterruptedException, stop() 사용 X, 협조적 
 <summary>&nbsp;7. 스레드풀이란 무엇이고, 왜 사용하는지 설명해주세요.</summary>
 
 ```
+스레드 재사용, 자원 관리, 동시 실행 제한, ExecutorService(Java의 경우)
 ```
 </details>
 
@@ -1215,6 +1218,8 @@ boolean 플래그, interrupt(),InterruptedException, stop() 사용 X, 협조적 
 <summary>&nbsp;8. Executors.newCachedThreadPool()과 Executors.newFixedThreadPool()의 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
+Executors.newCachedThreadPool(): 동적 크기, 자동 제거
+Executors.newFixedThreadPool(): 고정 크기, 작업 큐
 ```
 </details>
 
@@ -1222,6 +1227,8 @@ boolean 플래그, interrupt(),InterruptedException, stop() 사용 X, 협조적 
 <summary>&nbsp;9. 멀티 프로세스와 멀티 스레드의 차이점에 대해 설명해주세요.</summary>
 
 ```
+멀티 프로세스: 독립 메모리, IPC(Inter-Process Communication)
+멀티 스레드: 공유 메모리, 동기화 문제
 ```
 </details>
 
