@@ -1260,6 +1260,8 @@ NEW, RUNNABLE, BLOCKED, WAITING, TIMED_WAITING, TERMINATED
 <summary>&nbsp;13. 컨텍스트 스위칭에 대해 설명해주세요.</summary>
 
 ```
+CPU 스케쥴링으로 실행 중인 스레드를 멈추고 다른 스레드로 바꾸는 과정, 오버헤드 발생
+현재 스레드의 상태를 저장하고, 새로운 스레드의 상태를 복원
 ```
 </details>
 
