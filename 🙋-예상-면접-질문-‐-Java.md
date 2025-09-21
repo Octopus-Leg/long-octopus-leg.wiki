@@ -1236,6 +1236,7 @@ Executors.newFixedThreadPool(): 고정 크기, 작업 큐
 <summary>&nbsp;10. 메인 스레드에 대해 설명해주세요.</summary>
 
 ```
+JVM 생성, main() 메소드, 부모 스레드, 일반 스레드
 ```
 </details>
 
@@ -1243,6 +1244,7 @@ Executors.newFixedThreadPool(): 고정 크기, 작업 큐
 <summary>&nbsp;11. 작업 스레드를 생성하는 방법에 대해 설명해주세요.</summary>
 
 ```
+Thread 상속, run() 오버라이딩, Runnable 인터페이스 구현해서 Thread 생성자에 전달(이 방법을 많이 씀), Callable & ExecutorService
 ```
 </details>
 
@@ -1250,6 +1252,7 @@ Executors.newFixedThreadPool(): 고정 크기, 작업 큐
 <summary>&nbsp;12. 스레드 상태엔 어떤 것이 있고, 각 상태에 대해 설명해주세요.</summary>
 
 ```
+NEW, RUNNABLE, BLOCKED, WAITING, TIMED_WAITING, TERMINATED
 ```
 </details>
 
@@ -1264,6 +1267,8 @@ Executors.newFixedThreadPool(): 고정 크기, 작업 큐
 <summary>&nbsp;14. 공유 자원과 임계 영역에 대해 설명해주세요.</summary>
 
 ```
+여러 스레드가 동시에 접근할 수 있는 변수가 객체
+공유 자원에 접근하는 코드 부분 -> 데이터 불일치, 경쟁 상태 유발, 동기화 필요
 ```
 </details>
 
@@ -1271,6 +1276,8 @@ Executors.newFixedThreadPool(): 고정 크기, 작업 큐
 <summary>&nbsp;15. StringBuffer와 StringBuilder를 동시성과 관련해서 설명해주세요.</summary>
 
 ```
+StringBuffer - thread-safe, 멀티 스레드 환경, 동기화 오버헤드
+StringBuilder - 빠르지만 멀티 스레드 환경 안전 X
 ```
 </details>
 </details>
