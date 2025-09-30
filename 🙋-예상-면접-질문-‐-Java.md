@@ -1290,6 +1290,7 @@ StringBuilder - 빠르지만 멀티 스레드 환경 안전 X
 <summary>&nbsp;1. Java의 스트림(Stream)이 무엇인지 설명해주세요.</summary>
 
 ```
+Java 8, 함수형 프로그래밍, 선언적
 ```
 </details>
 
@@ -1297,6 +1298,8 @@ StringBuilder - 빠르지만 멀티 스레드 환경 안전 X
 <summary>&nbsp;2. Collection과 Stream의 차이점을 설명해주세요.</summary>
 
 ```
+Collection: 데이터 저장, 외부 반복, 즉시 계산, 재사용
+Stream: 데이터 처리, 내부 반복, 지연 계산, 일회용
 ```
 </details>
 
@@ -1304,6 +1307,8 @@ StringBuilder - 빠르지만 멀티 스레드 환경 안전 X
 <summary>&nbsp;3. 내부 반복자와 외부 반복자의 차이점을 설명해주세요.</summary>
 
 ```
+내부 반복자: forEach(), map(), 병렬 처리
+외부 반복자: for문, Iterator, 제어 역전
 ```
 </details>
 
@@ -1311,6 +1316,7 @@ StringBuilder - 빠르지만 멀티 스레드 환경 안전 X
 <summary>&nbsp;4. I/O Stream이 무엇인지 설명해주세요.</summary>
 
 ```
+연속적인 데이터 흐름, 바이트 기반 스트림(InputStream, OutputStream), 문자 기반 스트림(Reader, Writer)
 ```
 </details>
 
@@ -1318,6 +1324,7 @@ StringBuilder - 빠르지만 멀티 스레드 환경 안전 X
 <summary>&nbsp;5. 필터 스트림이 무엇인지 설명해주세요.</summary>
 
 ```
+보조 스트림, 데코레이터 패턴, BufferedInputStream, DataInputStream, ObjectInputStream
 ```
 </details>
 
@@ -1325,6 +1332,8 @@ StringBuilder - 빠르지만 멀티 스레드 환경 안전 X
 <summary>&nbsp;6. 버퍼링과 Buffered 필터 스트림에 대해서 설명해주세요.</summary>
 
 ```
+버퍼링: 버퍼(Buffer)
+Buffered 필터 스트림: BufferedInputStream, BufferedOutputStream, BufferedReader, BufferedWriter
 ```
 </details>
 
@@ -1332,6 +1341,7 @@ StringBuilder - 빠르지만 멀티 스레드 환경 안전 X
 <summary>&nbsp;7. 스트림 파이프라인(pipelines)이 무엇인지 설명해주세요.</summary>
 
 ```
+중간 연산(Intermediate Operation), 최종 연산(Terminal Operation), 지연 평가(Lazy Evaluation)
 ```
 </details>
 
@@ -1339,6 +1349,7 @@ StringBuilder - 빠르지만 멀티 스레드 환경 안전 X
 <summary>&nbsp;8. 문자 스트림이 무엇인지 설명해주세요.</summary>
 
 ```
+Reader, Writer, 문자 인코딩 처리, 유니코드, FileReader, FileWriter, BufferedReader, BufferedWriter
 ```
 </details>
 
