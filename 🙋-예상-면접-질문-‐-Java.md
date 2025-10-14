@@ -1357,6 +1357,7 @@ Reader, Writer, 문자 인코딩 처리, 유니코드, FileReader, FileWriter, B
 <summary>&nbsp;9. 스트림을 생성하는 방법에 대해 아는대로 설명해주세요.</summary>
 
 ```
+컬렉션(list.stream()), 배열(Arrays.stream()), Stream.of(), Files.lines(), 무한 스트림(Stream.iterate(), Stream.generate())
 ```
 </details>
 
@@ -1364,6 +1365,7 @@ Reader, Writer, 문자 인코딩 처리, 유니코드, FileReader, FileWriter, B
 <summary>&nbsp;10. Files.lines() 메소드를 사용하여 파일로부터 스트림을 얻는 과정을 설명해주세요.</summary>
 
 ```
+BufferedReader, Stream<String>, 지연 생성/읽기, 자동 자원 해제(try-with-resources)
 ```
 </details>
 
@@ -1371,6 +1373,7 @@ Reader, Writer, 문자 인코딩 처리, 유니코드, FileReader, FileWriter, B
 <summary>&nbsp;11. 스트림의 필터링 메소드에 대해서 설명해주세요.</summary>
 
 ```
+filter(), distinct(), 조건 충족, 중복 제거, 중간 연산
 ```
 </details>
 
@@ -1378,6 +1381,7 @@ Reader, Writer, 문자 인코딩 처리, 유니코드, FileReader, FileWriter, B
 <summary>&nbsp;12. 스트림에서 map()과 flatMap()의 차이점을 설명해주세요.</summary>
 
 ```
+변환, 1:1 매핑/평탄화, 스트림 내 스트림
 ```
 </details>
 
@@ -1385,6 +1389,7 @@ Reader, Writer, 문자 인코딩 처리, 유니코드, FileReader, FileWriter, B
 <summary>&nbsp;13. 기본 타입 스트림(IntStream, LongStream, DoubleStream)에서 요소를 변환하는 방법에 대해서 설명해주세요.</summary>
 
 ```
+박싱/언박싱, mapToInt(), mapToLong(), mapToObj(), boxed(), 성능 최적화
 ```
 </details>
 
@@ -1392,6 +1397,7 @@ Reader, Writer, 문자 인코딩 처리, 유니코드, FileReader, FileWriter, B
 <summary>&nbsp;14. 스트림 요소를 정렬하는 방법에 대해서 설명해주세요.</summary>
 
 ```
+sorted(), 자연적 순서(Comparable), 커스텀 순서(Comparator), 중간 연산
 ```
 </details>
 
@@ -1399,6 +1405,8 @@ Reader, Writer, 문자 인코딩 처리, 유니코드, FileReader, FileWriter, B
 <summary>&nbsp;15. Comparable, Comparator의 차이점에 대해 설명해주세요.</summary>
 
 ```
+Comparable - 하나의 정렬 기준 compareTo() 메소드 구현, 객체 자신의 정렬 기준
+Comparator - 다양한 정렬 기준 compare() 메소드 구현, 객체 외부에서 별도의 정렬 기준
 ```
 </details>
 
@@ -1406,6 +1414,7 @@ Reader, Writer, 문자 인코딩 처리, 유니코드, FileReader, FileWriter, B
 <summary>&nbsp;16. 스트림에서 루핑이란 무엇인지 설명하고, peek()와 forEach() 메소드의 차이점에 대해 설명해주세요.</summary>
 
 ```
+요소 반복/처리, 중간(peek)/최종 연산(forEach), 디버깅(peek)/부수 효과(forEach), 스트림 소모(forEach)
 ```
 </details>
 
