@@ -1438,7 +1438,6 @@ accept() 메서드, forEach(), peek()
 <summary>&nbsp;19. 스트림에서 지연 연산(lazy evaluation)이란 무엇이며, 어떤 장점이 있는지 설명해주세요.</summary>
 
 ```
-답변:
 중간 연산, 최종 연산, 성능 최적화, short-circuit
 ```
 </details>
