@@ -1422,6 +1422,7 @@ Comparator - 다양한 정렬 기준 compare() 메소드 구현, 객체 외부�
 <summary>&nbsp;17. 함수형 인터페이스란 무엇인지 설명해주세요.</summary>
 
 ```
+단일 추상 메소드, Java 8, 람다 표현식
 ```
 </details>
 
@@ -1429,6 +1430,7 @@ Comparator - 다양한 정렬 기준 compare() 메소드 구현, 객체 외부�
 <summary>&nbsp;18. Consumer 인터페이스는 어떤 역할을 하는지 설명해주세요.</summary>
 
 ```
+accept() 메서드, forEach(), peek()
 ```
 </details>
 
@@ -1436,6 +1438,8 @@ Comparator - 다양한 정렬 기준 compare() 메소드 구현, 객체 외부�
 <summary>&nbsp;19. 스트림에서 지연 연산(lazy evaluation)이란 무엇이며, 어떤 장점이 있는지 설명해주세요.</summary>
 
 ```
+답변:
+중간 연산, 최종 연산, 성능 최적화, short-circuit
 ```
 </details>
 
@@ -1443,6 +1447,7 @@ Comparator - 다양한 정렬 기준 compare() 메소드 구현, 객체 외부�
 <summary>&nbsp;20. peek() 메소드를 사용하여 데이터를 수정하는 것이 권장되지 않는 이유에 대해 설명해주세요.</summary>
 
 ```
+디버깅용, 불변성
 ```
 </details>
 
@@ -1450,6 +1455,7 @@ Comparator - 다양한 정렬 기준 compare() 메소드 구현, 객체 외부�
 <summary>&nbsp;21. 스트림에서 매칭이란 무엇인지 설명하고, 어떤 메소드가 있는지 설명해주세요.</summary>
 
 ```
+최종 연산, allMatch(), anyMatch(), noneMatch()
 ```
 </details>
 
@@ -1457,6 +1463,7 @@ Comparator - 다양한 정렬 기준 compare() 메소드 구현, 객체 외부�
 <summary>&nbsp;22. Predicate 인터페이스는 어떤 역할을 하는지 설명해주세요.</summary>
 
 ```
+매개변수, test() 메소드, 조건 검사
 ```
 </details>
 
@@ -1464,6 +1471,7 @@ Comparator - 다양한 정렬 기준 compare() 메소드 구현, 객체 외부�
 <summary>&nbsp;23. Optional 클래스에 대해 설명해주세요.</summary>
 
 ```
+Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 ```
 </details>
 
