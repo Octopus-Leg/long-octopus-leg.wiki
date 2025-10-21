@@ -1512,7 +1512,7 @@ Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 <summary>&nbsp;28. Collector와 Collectors에 대해 설명해주세요.</summary>
 
 ```
-Collector - 인터페이스, collect() 메소드가 스트림을 어떻게 수집할지 정의
+Collector - 인터페이스, collect() 메소드가 스트림을 어떻게 수집할지 정의(collect() 메소드의 매개변수)
 Collectors - 유틸리티 클래스, Collector 구현체들을 제공하는 팩토리 메소드 모음, toList(), groupingBy() 정적 메소드
 ```
 </details>
