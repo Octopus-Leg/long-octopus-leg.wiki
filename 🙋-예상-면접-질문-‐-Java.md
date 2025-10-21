@@ -1478,6 +1478,8 @@ Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 <summary>&nbsp;24. OptionalDouble, OptionalInt, OptionalLong과 같은 기본형 특화 Optional 클래스들이 존재하는 이유에 대해 설명해주세요.</summary>
 
 ```
+오토박싱(기본형 -> 래퍼 클래스) 발생, 오버헤드
+(Optional<Integer>와 같은 제네릭을 사용하면 래퍼 클래스로 바꾸는 과정 -> 오버헤드 발생)
 ```
 </details>
 
@@ -1485,6 +1487,7 @@ Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 <summary>&nbsp;25. reduce() 메소드에 identity 매개값의 유무에 따른 차이점에 대해 설명해주세요.</summary>
 
 ```
+초기값 유무, 스트림 비어 있으면 초기값 반환/ Optional.empty를 반환
 ```
 </details>
 
@@ -1492,6 +1495,7 @@ Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 <summary>&nbsp;26. BinaryOperator 인터페이스의 역할에 대해 설명해주세요.</summary>
 
 ```
+동일한 타입의 두 개의 매개변수, 하나의 결과값을 반환, 함수형 인터페이스
 ```
 </details>
 
@@ -1499,6 +1503,8 @@ Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 <summary>&nbsp;27. collect() 메소드의 용도와 역할에 대해 설명해주세요.</summary>
 
 ```
+최종 연산, 스트림의 요소들을 List, Set, Map 같은 컬렉션으로 변환하거나 다른 객체로 변환하여 수집함
+그룹핑, 통계 계산 등 가공 작업을 마무리할 때 사용됨. (ex. collect(Collectors.toList()))
 ```
 </details>
 
@@ -1506,6 +1512,8 @@ Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 <summary>&nbsp;28. Collector와 Collectors에 대해 설명해주세요.</summary>
 
 ```
+Collector - 인터페이스, collect() 메소드가 스트림을 어떻게 수집할지 정의
+Collectors - 유틸리티 클래스, Collector 구현체들을 제공하는 팩토리 메소드 모음, toList(), groupingBy() 정적 메소드
 ```
 </details>
 
@@ -1513,6 +1521,8 @@ Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 <summary>&nbsp;29. Collectors.groupingBy()에서 두 번째 매개변수의 역할은 무엇인지 설명해주세요.</summary>
 
 ```
+첫 번째 매개변수(분류 기준), 두 번째 매개번수(다시 수집을 정의)
+생략하면 기본적으로 Collectors.toList()가 적용됨.
 ```
 </details>
 
@@ -1520,6 +1530,8 @@ Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 <summary>&nbsp;30. 동시성과 병렬성에 대해 설명해주세요.</summary>
 
 ```
+동시성 - 논리적, 싱글 코어에서도 컨텍스트 스위칭을 통해 동시에 실행하는 것처럼 보이게 함
+병렬성 - 물리적, 실제로 여러 작업이 동시에 여러 코어에서 실행되는 것
 ```
 </details>
 
@@ -1527,6 +1539,7 @@ Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 <summary>&nbsp;31. 병렬 스트림의 내부 동작 방식(포크조인 프레임워크)을 설명해주세요.</summary>
 
 ```
+분할 정복 알고리즘, 포크(재귀적으로 분할, ForkJoinPool에서 병렬로 처리), 조인(하나로 병합)
 ```
 </details>
 
@@ -1534,6 +1547,8 @@ Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 <summary>&nbsp;32. 병렬 처리 성능에 영향을 미치는 요인은 어떤게 있는지 설명해주세요.</summary>
 
 ```
+데이터 크기, 요소당 처리하는 비용, 오버헤드(순차 처리보다 느릴 수도), 데이터 구조(LinkedList는 분할 어려움)
+CPU 코어의 수
 ```
 </details>
 
@@ -1541,6 +1556,9 @@ Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 <summary>&nbsp;33. 병렬 스트림 사용시 데이터의 순서(ordering)가 유지되는지 설명해주세요.</summary>
 
 ```
+순서 유지 X
+ForEach() -> 순서 유지 X
+ForEachOrdered() -> 순서 유지 O, 속도 저하
 ```
 </details>
 </details>
