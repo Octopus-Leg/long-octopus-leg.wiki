@@ -1495,7 +1495,7 @@ Java 8, NullPointerException, isPresent(), orElse(), 함수형 메소드
 <summary>&nbsp;26. BinaryOperator 인터페이스의 역할에 대해 설명해주세요.</summary>
 
 ```
-동일한 타입의 두 개의 매개변수, 하나의 결과값을 반환, 함수형 인터페이스
+동일한 타입의 두 개의 매개변수, 하나의 결과값을 반환, 함수형 인터페이스, apply()
 ```
 </details>
 
