@@ -1618,6 +1618,9 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;8. 가상 스레드를 생성하는 메서드에 대해서 설명해 주세요.</summary>
 
 ```
+Thread.ofVirtual().start() - Builder 패턴으로 가상 스레드를 만들고 시작하는 방법
+Thread.startVirtualThread(Runnable) - 바로 가상 스레드를 생성하고 실행하는 간편한 방법
+Executors.newVirtualThreadPerTaskExecutor() - ExecutorService를 통해 가상 스레드를 관리하는 방법
 ```
 </details>
 
@@ -1625,6 +1628,7 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;9. 가상 스레드를 스레드풀에 넣어서 풀링해서 써도 될까요?</summary>
 
 ```
+안티패턴, 경량 스레드, 생성 비용 저렴, per-task 생성
 ```
 </details>
 
@@ -1632,6 +1636,7 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;10. SequencedCollection은 왜 도입되었나요?</summary>
 
 ```
+순서가 있는 컬렉션, 일관된 API, 첫/마지막 요소 접근, 역순 뷰 + List - get(0)/Deque - getFirst()
 ```
 </details>
 
@@ -1639,6 +1644,7 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;11. LinkedHashSet과 SequencedSet의 차이점이 무엇인지 설명해주세요.</summary>
 
 ```
+인터페이스 vs 구현 클래스, 순서 보장 API
 ```
 </details>
 
@@ -1646,6 +1652,7 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;12. 순차 컬렉션이 없는 환경에서 순서를 보장하기 위한 방법으로 무엇이 있을까요?</summary>
 
 ```
+순서를 보장하는 구현체 선택(LinkedList/LinkedHashSet/LinkedHashMap)
 ```
 </details>
 
@@ -1653,6 +1660,7 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;13. 불변 순차 컬렉션을 어떻게 만들 수 있나요?</summary>
 
 ```
+Collections.unmodifiableSequencedXXX(), List.of(), Set.of(), Collections.unmodifiableList()
 ```
 </details>
 
@@ -1660,6 +1668,7 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;14. 자바 21에서는 문자셋이 어떻게 바뀌었는지 설명해주세요.</summary>
 
 ```
+Java 18+ UTF-8 기본 문자셋, Windows - MS949 (CP949), Linux, macOS - UTF-8
 ```
 </details>
 
@@ -1667,6 +1676,7 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;15. 운영체제마다 다른 문자셋을 썼을 때 발생 가능한 문제에 대해서 설명해주세요.</summary>
 
 ```
+인코딩 불일치, 문자 깨짐, 크로스 플랫폼 이슈
 ```
 </details>
 </details>
