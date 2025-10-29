@@ -1569,6 +1569,7 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;1. 자바 21에서 강화된 내용을 간략하게 설명해주세요.</summary>
 
 ```
+가상 스레드, 스위치 패턴 매칭, 레코드 패턴, 순차 컬렉션
 ```
 </details>
 
@@ -1576,6 +1577,7 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;2. var의 역할이 무엇인지 설명하고, 사용하는 것을 추천하지 않는 이유에 대해 설명해주세요.</summary>
 
 ```
+Java 10, 지역 변수 타입 추론, 컴파일러, 가독성 저하
 ```
 </details>
 
@@ -1583,6 +1585,8 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;3. 자바 17 이전과 자바 21 이후 switch 문의 null 처리에 대해 설명해주세요.</summary>
 
 ```
+Java 17 이전: NullPointerException, null 체크
+Java 21: null case 지원. case null ->
 ```
 </details>
 
@@ -1590,6 +1594,7 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;4. 가드에 대해 설명해주세요.</summary>
 
 ```
+스위치 패턴 매칭, when 키워드, boolean 조건
 ```
 </details>
 
@@ -1597,6 +1602,7 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;5. switch 문에서 인터페이스 타입의 표현값이 어떻게 사용되는지 설명해주세요.</summary>
 
 ```
+인터페이스 타입, 타입 검사, default 절X
 ```
 </details>
 
@@ -1604,6 +1610,7 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;6. 자바 21에서 지원하는 레코드 패턴에 대해 설명해주세요.</summary>
 
 ```
+구조 분해, Record 컴포넌트 추출
 ```
 </details>
 
@@ -1611,6 +1618,8 @@ ForEachOrdered() -> 순서 유지 O, 속도 저하
 <summary>&nbsp;7. 가상 스레드(Virtual Thread)란 무엇이고, 플랫폼 스레드와의 차이에 대해 설명해주세요.</summary>
 
 ```
+가상 스레드: 경량 스레드, JVM 관리, M:N 매핑
+플랫폼 스레드: OS 스레드, 1:1 매핑, 비용
 ```
 </details>
 
