@@ -1629,7 +1629,7 @@ Java 21: null case 지원. case null ->
 ```
 Thread.ofVirtual().start() - Builder 패턴으로 가상 스레드를 만들고 시작하는 방법
 Thread.startVirtualThread(Runnable) - 바로 가상 스레드를 생성하고 실행하는 간편한 방법
-Executors.newVirtualThreadPerTaskExecutor() - ExecutorService를 통해 가상 스레드를 관리하는 방법
+Executors.newVirtualThreadPerTaskExecutor() - ExecutorService를 통해 가상 스레드를 관리하는 방법(스레드풀)
 ```
 </details>
 
@@ -1669,7 +1669,7 @@ Executors.newVirtualThreadPerTaskExecutor() - ExecutorService를 통해 가상 �
 <summary>&nbsp;13. 불변 순차 컬렉션을 어떻게 만들 수 있나요?</summary>
 
 ```
-Collections.unmodifiableSequencedXXX(), List.of(), Set.of(), Collections.unmodifiableList()
+Collections.unmodifiableSequencedXXX(), Collections.unmodifiableXXX()
 ```
 </details>
 
@@ -1677,7 +1677,7 @@ Collections.unmodifiableSequencedXXX(), List.of(), Set.of(), Collections.unmodif
 <summary>&nbsp;14. 자바 21에서는 문자셋이 어떻게 바뀌었는지 설명해주세요.</summary>
 
 ```
-Java 18+ UTF-8 기본 문자셋, Windows - MS949 (CP949), Linux, macOS - UTF-8
+Java 18+ UTF-8 기본 문자셋, Windows - MS949 (CP949), Linux, macOS - UTF-8, 한글 바이트 수 다름.
 ```
 </details>
 
