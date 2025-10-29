@@ -1629,7 +1629,7 @@ Java 21: null case 지원. case null ->
 ```
 Thread.ofVirtual().start() - Builder 패턴으로 가상 스레드를 만들고 시작하는 방법
 Thread.startVirtualThread(Runnable) - 바로 가상 스레드를 생성하고 실행하는 간편한 방법
-Executors.newVirtualThreadPerTaskExecutor() - ExecutorService를 통해 가상 스레드를 관리하는 방법(스레드풀)
+Executors.newVirtualThreadPerTaskExecutor() - ExecutorService를 통해 가상 스레드를 관리하는 방법
 ```
 </details>
 
