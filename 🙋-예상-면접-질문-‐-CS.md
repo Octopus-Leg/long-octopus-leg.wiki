@@ -1,4 +1,4 @@
-## [📖 면접을 위한 CS 전공지식 노트](https://github.com/2025-cs-study/long-octopus-leg/wiki/%EB%A9%B4%EC%A0%91%EC%9D%84-%EC%9C%84%ED%95%9C-CS-%EC%A0%84%EA%B3%B5%EC%A7%80%EC%8B%9D-%EB%85%B8%ED%8A%B8)
+## [📖 면접을 위한 CS 전공지식 노트](https://github.com/2025-cs-study/long-octopus-leg/wiki/%F0%9F%93%96-%EB%A9%B4%EC%A0%91%EC%9D%84-%EC%9C%84%ED%95%9C-CS-%EC%A0%84%EA%B3%B5%EC%A7%80%EC%8B%9D-%EB%85%B8%ED%8A%B8)
 <details>
 <summary><h3> 02 | 네트워크 </h3></summary>
 
