@@ -1,4 +1,4 @@
-## [📖 이것이 자바다](https://github.com/2025-cs-study/long-octopus-leg/wiki/%EC%9D%B4%EA%B2%83%EC%9D%B4-%EC%9E%90%EB%B0%94%EB%8B%A4)
+## [📖 이것이 자바다](https://github.com/2025-cs-study/long-octopus-leg/wiki/%F0%9F%93%96-%EC%9D%B4%EA%B2%83%EC%9D%B4-%EC%9E%90%EB%B0%94%EB%8B%A4)
 <details>
 <summary><h3> 05 | 참조 타입 </h3></summary>
 <details>
