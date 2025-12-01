@@ -23,7 +23,7 @@
 <summary>&nbsp;3. IoC와 DI에 대해 설명하고, 스프링에서 이들이 어떻게 구현되는지 설명해주세요.</summary>
 
 ```
-IoC: 제어권 역전, IoC 컨테이너
+IoC: 제어의 역전, IoC 컨테이너
 DI: 생성자/세터/필드 주입, @Autoowired, 결합도 감소
 ```
 </details>
