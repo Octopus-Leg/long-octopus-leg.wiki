@@ -65,7 +65,6 @@ Service Discovery, API Gateway, Circuit Breaker 같은 기능을 제공하여 MS
 
 ```
 쿼리가 기하급수적으로 늘어나는 N+1 문제 -> Fetch Join
-
 ```
 </details>
 
