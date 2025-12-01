@@ -85,7 +85,7 @@ Service Discovery, API Gateway, Circuit Breaker 같은 기능을 제공하여 MS
 <summary>&nbsp;2. 스프링에서 빈을 등록하는 방법에 대해서 아는대로 설명해주세요.</summary>
 
 ```
-@Component(@Controller, @Service...), @Configuration + @Bean
+@Component(@Controller, @Service...), @Configuration + @Bean(주로 외부 라이브러리), registerBean()(동적으로 빈 등록)
 ```
 </details>
 
