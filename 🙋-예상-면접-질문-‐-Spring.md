@@ -56,7 +56,7 @@ DI: 생성자/세터/필드 주입, @Autoowired, 결합도 감소
 <summary>&nbsp;7. 마이크로서비스 아키텍처에서 스프링 클라우드가 어떤 역할을 하는지 설명해주세요.</summary>
 
 ```
-
+Service Discovery, API Gateway, Circuit Breaker 같은 기능을 제공하여 MSA를 안정적으로 운영
 ```
 </details>
 
@@ -64,6 +64,7 @@ DI: 생성자/세터/필드 주입, @Autoowired, 결합도 감소
 <summary>&nbsp;8. 스프링을 사용해 본 프로젝트에서 가장 어려웠던 문제는 무엇이었으며, 어떻게 해결했는지 설명해주세요.</summary>
 
 ```
+쿼리가 기하급수적으로 늘어나는 N+1 문제 -> Fetch Join
 
 ```
 </details>
@@ -77,7 +78,7 @@ DI: 생성자/세터/필드 주입, @Autoowired, 결합도 감소
 <summary>&nbsp;1. 메이븐(Maven)이 무엇인지 설명해주세요.</summary>
 
 ```
-
+빌드와 의존성을 관리해주는 도구, pom.xml, 컴파일 테스트 패키징 배포까지의 빌드 과정을 표준화
 ```
 </details>
 
@@ -85,7 +86,7 @@ DI: 생성자/세터/필드 주입, @Autoowired, 결합도 감소
 <summary>&nbsp;2. 스프링에서 빈을 등록하는 방법에 대해서 아는대로 설명해주세요.</summary>
 
 ```
-
+@Component(@Controller, @Service...), @Configuration + @Bean
 ```
 </details>
 
@@ -93,7 +94,7 @@ DI: 생성자/세터/필드 주입, @Autoowired, 결합도 감소
 <summary>&nbsp;3. 스프링에서 스테레오타입 애너테이션에는 어떤 것들이 있는지 설명해주세요.</summary>
 
 ```
-
+@Controller, @Service, @Repository, 역할 명시
 ```
 </details>
 
@@ -101,7 +102,7 @@ DI: 생성자/세터/필드 주입, @Autoowired, 결합도 감소
 <summary>&nbsp;4. 빈 이름 충돌이 발생했을 때 해결 방법에 대해서 설명해주세요.</summary>
 
 ```
-
+@Primary, @Qualifier("빈 이름"), 빈 이름 직접 지정
 ```
 </details>
 
@@ -109,7 +110,7 @@ DI: 생성자/세터/필드 주입, @Autoowired, 결합도 감소
 <summary>&nbsp;5. 동적으로 빈을 등록할 경우 생길 수 있는 문제점에 대해서 설명해주세요.</summary>
 
 ```
-
+디버깅, 복잡도, 싱글톤 보장 주의, 초기화 시점
 ```
 </details>
 
