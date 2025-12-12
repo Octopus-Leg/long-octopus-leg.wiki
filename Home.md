@@ -2,7 +2,7 @@
 
 ![cs-img](https://github.com/user-attachments/assets/6f24ed8b-2338-4dab-a8e1-cfd4bc2c34ec)
 
-CS Study 시작(2024.12.12 ~ ) | 📝[학습 로그](https://github.com/2025-cs-study/2025-CS-Study/issues)
+CS Study 시작 (2024.12.12 ~ ) | 📝[학습 로그](https://github.com/2025-cs-study/2025-CS-Study/issues)
 
 ## 학습 목표
 - 최소 8권 이상의 관련 서적을 함께 학습한다.
