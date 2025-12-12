@@ -122,7 +122,7 @@ Service Discovery, API Gateway, Circuit Breaker 같은 기능을 제공하여 MS
 <summary>&nbsp;1. @Bean 메서드에서 다른 @Bean 메서드를 직접 호출할 때 스프링이 어떻게 싱글톤 인스턴스를 보장하는지 설명해주세요.</summary>
 
 ```
-
+@Configuration, CGLIB 프록시
 ```
 </details>
 
@@ -130,7 +130,8 @@ Service Discovery, API Gateway, Circuit Breaker 같은 기능을 제공하여 MS
 <summary>&nbsp;2. 스프링에서 빈 간의 관계를 구현하는 두 가지 방법인 와이어링과 오토와이어링의 차이점에 대해 설명해주세요.</summary>
 
 ```
-
+와이어링: 명시적 설정, 설정 기반(@Bean)
+오토와이어링: 자동 주입, 애너테이션 기반(@Autowired)
 ```
 </details>
 
@@ -138,7 +139,7 @@ Service Discovery, API Gateway, Circuit Breaker 같은 기능을 제공하여 MS
 <summary>&nbsp;3. @Autowired 애너테이션을 사용한 의존성 주입의 세 가지 방법에 대해 설명하고, 각각의 장단점을 비교해주세요.</summary>
 
 ```
-
+생성자/세터/필드 주입, 불변성, 테스트 용이성
 ```
 </details>
 
@@ -146,7 +147,7 @@ Service Discovery, API Gateway, Circuit Breaker 같은 기능을 제공하여 MS
 <summary>&nbsp;4. 생성자 주입 방식이 프로덕션 코드에서 가장 권장되는 이유에 대해 설명해주세요.</summary>
 
 ```
-
+불변성, final, 필수 의존성, 순환 의존성 발견
 ```
 </details>
 
@@ -154,7 +155,7 @@ Service Discovery, API Gateway, Circuit Breaker 같은 기능을 제공하여 MS
 <summary>&nbsp;5. 필드 주입 방식보다 생성자 주입 방식이 테스트하기 더 용이한 이유에 대해 설명해주세요.</summary>
 
 ```
-
+POJO (순수 자바 객체), Mock 객체, 스프링 컨테이너 불필요, 단위 테스트
 ```
 </details>
 
