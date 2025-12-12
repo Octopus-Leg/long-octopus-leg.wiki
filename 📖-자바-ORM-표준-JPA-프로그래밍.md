@@ -6,7 +6,7 @@
 
 ## 📝 Study Log
 
-| 순서 | 주제 | Seohee | Minju |
+| 순서 | 주제 | [seohee-P](https://github.com/seohee-P) | [mango606](https://github.com/mango606) |
 |:---:|:---|:---:|:---:|
 | 01 | **JPA 소개** | [🐙](01_jpa_seohee.md) | [🐙](01_jpa_minju.md) |
 | 02 | **JPA 시작** | [🐙](02_jpa_start_seohee.md) | [🐙](02_jpa_start_minju.md) |
