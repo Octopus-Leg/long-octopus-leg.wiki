@@ -248,7 +248,7 @@ A가 B를 참조, B가 A를 참조, 무한 루프, A라는 빈이 B라는 빈을
 <summary>&nbsp;6. 스프링에서 어떤 객체를 빈으로 등록해야 할지 설명해주세요.</summary>
 
 ```
-
+재사용성, 의존성 주입, 생명주기 관리
 ```
 </details>
 
@@ -256,7 +256,7 @@ A가 B를 참조, B가 A를 참조, 무한 루프, A라는 빈이 B라는 빈을
 <summary>&nbsp;7. 스프링이 관리하지 않는 객체는 어떤 경우에 생기며, 어떻게 처리할 수 있을까요?</summary>
 
 ```
-
+DTO/Entity(데이터 전달 객체), new 키워드, 외부 라이브러리의 객체(@Component를 붙일 수 X), @Bean 메소드 + @Configuration 으로 직접 등록
 ```
 </details>
 
@@ -269,7 +269,7 @@ A가 B를 참조, B가 A를 참조, 무한 루프, A라는 빈이 B라는 빈을
 <summary>&nbsp;1. 싱글톤이 무엇인지 설명해주세요.</summary>
 
 ```
-
+하나의 인스턴스, 공유, stateless, 동시성, 메모리 효율
 ```
 </details>
 
@@ -277,7 +277,7 @@ A가 B를 참조, B가 A를 참조, 무한 루프, A라는 빈이 B라는 빈을
 <summary>&nbsp;2. 싱글톤과 프로토타입의 차이점이 무엇인지 설명해주세요.</summary>
 
 ```
-
+인스턴스 개수, 생성 시점, 생명주기 관리, stateless vs stateful
 ```
 </details>
 
