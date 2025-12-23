@@ -292,7 +292,7 @@ DTO/Entity(데이터 전달 객체), new 키워드, 외부 라이브러리의 �
 <summary>&nbsp;1. 스프링 AOP에서 프록시 방식의 장단점은 무엇인지 설명해주세요.</summary>
 
 ```
-
+간단한 설정, JDK 동적 프록시, CGLIB, 자기 호출, public 메서드 제한
 ```
 </details>
 
@@ -300,7 +300,7 @@ DTO/Entity(데이터 전달 객체), new 키워드, 외부 라이브러리의 �
 <summary>&nbsp;2. 애스펙트 로직에 대해 설명해주세요.</summary>
 
 ```
-
+횡단 관심사, 모듈화, Advice + Pointcut, 로깅, 트랜잭션 관리
 ```
 </details>
 
@@ -308,7 +308,7 @@ DTO/Entity(데이터 전달 객체), new 키워드, 외부 라이브러리의 �
 <summary>&nbsp;3. 스프링 AOP란 무엇이고, 사용하는 실제 사례에 대해 설명해주세요.</summary>
 
 ```
-
+관점 지향 프로그래밍, @Transactional, 로깅, @Cacheable
 ```
 </details>
 
@@ -316,7 +316,7 @@ DTO/Entity(데이터 전달 객체), new 키워드, 외부 라이브러리의 �
 <summary>&nbsp;4. @Aspect 애너테이션의 역할은 무엇인지, 스프링 컨텍스트에 자동으로 빈으로 등록되는지 설명해주세요.</summary>
 
 ```
-
+횡단 관심사, @Component, 빈 수동 등록
 ```
 </details>
 
@@ -324,7 +324,10 @@ DTO/Entity(데이터 전달 객체), new 키워드, 외부 라이브러리의 �
 <summary>&nbsp;5. 스프링 AOP에서 Aspect, Join Point, Pointcut, Advice의 개념을 설명해주세요.</summary>
 
 ```
-
+Aspect: 모듈화
+Join Point: 메서드 실행 시점
+Pointcut: 필터링, 표현식
+Advice: 부가 기능 로직
 ```
 </details>
 
