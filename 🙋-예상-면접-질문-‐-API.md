@@ -152,3 +152,148 @@
 </details>
 
 </details>
+
+<details>
+<summary><h3> 05 | 비동기 API 설계 </h3></summary>
+
+<details>
+<summary>&nbsp;1. 애플리케이션 개발을 위해 리액티브 패러다임이 꼭 필요할까?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 리액티브 패러다임을 사용할 때의 단점이 있는가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 스프링 웹플럭스에서 HTTP 요청의 경우 누가 구독자 역할을 할까?</summary>
+
+```
+
+```
+</details>
+
+</details>
+
+<details>
+<summary><h3> 06 | 권한부여와 인증을 통해 REST 엔드포인트 보호하기 </h3></summary>
+
+<details>
+<summary>&nbsp;1. 보안 컨텍스트와 접근 주체란 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 토큰 서명 또는 토큰 암호화 중에서 JWT 보호에 선호되는 방법은 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;3. JWT를 사용하기 위한 모범 사례를 설명하라.</summary>
+
+```
+
+```
+</details>
+
+</details>
+
+<details>
+<summary><h3> 07 | 사용자 인터페이스 설계하기 </h3></summary>
+
+<details>
+<summary>&nbsp;1. props와 state의 차이는 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 이벤트는 무엇이고, 이벤트를 어떻게 리액트 컴포넌트에 바인딩하는가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 고차 컴포넌트(higher-order component)란 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+</details>
+
+<details>
+<summary><h3> 08 | API 테스트 </h3></summary>
+
+<details>
+<summary>&nbsp;1. 단위 테스트와 통합 테스트의 차이점은 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 단위 테스트와 통합 테스트를 분리하면 어떤 이점이 있는가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 객체에 대한 모의 객체를 생성하는 것과 객체의 동작을 감시하는 것의 차이점은 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+</details>
+
+<details>
+<summary><h3> 09 | 웹서비스 배포하기 </h3></summary>
+
+<details>
+<summary>&nbsp;1. 가상화와 컨테이너화의 차이점은 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 쿠버네티스는 어떤 용도로 사용하는가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;3. kubectl이란 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+</details>
