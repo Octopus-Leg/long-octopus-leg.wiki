@@ -297,3 +297,140 @@
 </details>
 
 </details>
+
+<details>
+<summary><h3> 10 | gRPC 시작하기 </h3></summary>
+
+<details>
+<summary>&nbsp;1. RPC란 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;2. gRPC는 REST와 어떻게 다르고 어떤 것을 사용해야 하는가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 최근 트렌드를 보거나 비슷한 타입의 작업을 하고 싶을 때 어떤 서비스 방식이 유용한가?</summary>
+
+```
+
+```
+</details>
+
+</details>
+
+<details>
+<summary><h3> 11 | gRPC API 개발 및 테스트 </h3></summary>
+
+<details>
+<summary>&nbsp;1. HTTP/2를 사용해서 대형 바이너리 객체를 전송할 경우 gRPC를 사용해야 하는 이유는 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 우리는 com.google.rpc.Status를 사용해서 예외 처리를 구현했다. 이것을 사용하지 않고도 할 수 있나?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;3. com.google.rpc.Status와 io.grpc.Status의 차이점은 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+</details>
+
+<details>
+<summary><h3> 12 | 서비스에 로깅 및 트레이싱 추가 </h3></summary>
+
+<details>
+<summary>&nbsp;1. 트레이스 ID와 스팬 ID의 차이점은 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 로그 생성하는 서버와 ELK 스택 간에 브로커를 사용해야 하는가? 그렇다면 왜 사용해야 하는가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;3. 집계는 어떻게 동작하는가?</summary>
+
+```
+
+```
+</details>
+
+</details>
+
+<details>
+<summary><h3> 13 | GraphQL 시작하기 </h3></summary>
+
+<details>
+<summary>&nbsp;1. GraphQL이 REST보다 더 좋은가? 그렇다면 어떤 측면에서 좋은가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 프래그먼트는 언제 사용해야 하는가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;3. GraphQL 쿼리에서 변수를 어떻게 사용할 수 있는가?</summary>
+
+```
+
+```
+</details>
+
+</details>
+
+<details>
+<summary><h3> 14 | GraphQL API 개발 및 테스트 </h3></summary>
+
+<details>
+<summary>&nbsp;1. GraphQL API를 구현할 때 graphql-java 라이브러리 대신 스프링의 DGS와 같은 프레임워크를 사용하는 이유는 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;2. 완전한 GraphQL 서버란 무엇인가?</summary>
+
+```
+
+```
+</details>
+
+</details>
