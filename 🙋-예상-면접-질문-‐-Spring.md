@@ -380,7 +380,7 @@ Advice: 부가 기능 로직
 <summary>&nbsp;1. 웹 앱과 일반 앱의 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
-
+실행 환경(브라우저/운영체제), 배포 방식(서버 배포/설치 및 업데이트 필요), 플랫폼 의존성(크로스 플랫폼/플랫폼별 개발 필요)
 ```
 </details>
 
@@ -388,7 +388,8 @@ Advice: 부가 기능 로직
 <summary>&nbsp;2. 웹 앱의 프론트엔드와 백엔드는 각각 어떤 역할을 하는지 설명해주세요.</summary>
 
 ```
-
+프론트엔드: 클라이언트, UI/UX, API 통신
+백엔드: 서버, 비즈니스 로직, 데이터베이 연동, 인증/인가
 ```
 </details>
 
@@ -396,7 +397,7 @@ Advice: 부가 기능 로직
 <summary>&nbsp;3. 경쟁 상태(Race Condition)는 어떤 상황에서 발생하며, 이를 방지하는 방법이 무엇인지 설명해주세요.</summary>
 
 ```
-
+공유 자원 동시 접근, synchronized, 비관적 락(@Lock(PESSIMISTIC_WRITE)), 낙관적 락(@Version), 분산 락, 트랜잭션 격리수준
 ```
 </details>
 
@@ -404,7 +405,7 @@ Advice: 부가 기능 로직
 <summary>&nbsp;4. 서블릿 컨테이너가 무엇인지 설명해주세요.</summary>
 
 ```
-
+서블릿 생명주기, Tomcat, HttpServletRequest/HttpServletResponse, 멀티스레딩, 세션 관리
 ```
 </details>
 
