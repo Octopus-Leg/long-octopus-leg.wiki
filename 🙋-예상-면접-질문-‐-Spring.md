@@ -335,7 +335,10 @@ Advice: 부가 기능 로직
 <summary>&nbsp;6. @Around, @Before, @After, @AfterReturning, @AfterThrowing 어드바이스의 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
-
+실행 시점, 제어 권한, ProceedingJoingPoint
+Around - 실행 전후
+Before - 실행 전
+After - 실행 후
 ```
 </details>
 
@@ -343,7 +346,9 @@ Advice: 부가 기능 로직
 <summary>&nbsp;7. 커스텀 애너테이션을 만들어 AOP를 적용하는 과정을 설명해주세요.</summary>
 
 ```
-
+@interface 로 커스텀 애너테이션을 정의
+적용 대상을 식별하기 메타 애너테이션을 붙임
+Aspect 클래스에서 포인트컷 표현 식에 @annotation(생성한 애너테이션)을 사용함
 ```
 </details>
 
@@ -351,7 +356,9 @@ Advice: 부가 기능 로직
 <summary>&nbsp;8. 스프링 AOP를 사용할 때 주의해야 하는 이유에 대해 설명해주세요.</summary>
 
 ```
-
+프록시 내부 호출 - 같은 클래스 내의 메서드를 호출할 때는 프록시를 거치지 않아서 AOP 안 먹힘.
+private - 프록시 기반이라 private에 적용할 수 없음.
+중요한 로직을 AOP에 쓰면 가독성이 떨어짐.
 ```
 </details>
 
@@ -359,7 +366,7 @@ Advice: 부가 기능 로직
 <summary>&nbsp;9. 여러 애스펙트가 동일한 조인트 포인트에 적용될 때 실행 순서를 어떻게 제어할 수 있는지 설명해주세요.</summary>
 
 ```
-
+@Order, Ordered 인터페이스
 ```
 </details>
 
@@ -367,7 +374,8 @@ Advice: 부가 기능 로직
 <summary>&nbsp;10. 스프링 AOP와 AspectJ의 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
-
+위빙 시점(런타임 vs 컴파일/로드타임)
+프록시 vs 바이트코드 조작
 ```
 </details>
 
@@ -413,7 +421,7 @@ Advice: 부가 기능 로직
 <summary>&nbsp;5. 스프링 부트와 스프링 프레임워크의 차이점이 무엇인가요?</summary>
 
 ```
-
+자동 설정, 내장 톰갯(WAS), 생산성, 의존성 관리
 ```
 </details>
 
@@ -421,7 +429,7 @@ Advice: 부가 기능 로직
 <summary>&nbsp;6. 의존성 스타터가 무엇인지 설명해 주세요.</summary>
 
 ```
-
+의존성 묶음, 버전 호환성 관리, spring-boot-starter-web
 ```
 </details>
 
@@ -429,7 +437,7 @@ Advice: 부가 기능 로직
 <summary>&nbsp;7. 스프링 MVC로 웹 앱을 구현할 때, DispatcherServlet의 역할이 무엇인지 설명해 주세요.</summary>
 
 ```
-
+프론트 컨트롤러, 요청 분기, 공통 처리
 ```
 </details>
 
