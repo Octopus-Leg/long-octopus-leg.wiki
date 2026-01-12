@@ -347,8 +347,9 @@ After - 실행 후
 
 ```
 @interface 로 커스텀 애너테이션을 정의
-적용 대상을 식별하기 메타 애너테이션을 붙임
-Aspect 클래스에서 포인트컷 표현 식에 @annotation(생성한 애너테이션)을 사용함
+적용 대상을 식별하기 메타 애너테이션을 붙임(@Target, @Retention)
+
+Aspect 클래스에서 포인트컷 표현식에 @annotation(생성한 애너테이션)을 사용함
 ```
 </details>
 
