@@ -338,7 +338,9 @@ Advice: 부가 기능 로직
 실행 시점, 제어 권한, ProceedingJoingPoint
 Around - 실행 전후
 Before - 실행 전
-After - 실행 후
+After - 실행 후 (무조건)
+AfterReturning - 실행 후 정상 종료 시
+AfterThrowing - 실행 후 예외 발생 시
 ```
 </details>
 
