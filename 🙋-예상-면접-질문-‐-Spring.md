@@ -453,7 +453,8 @@ private - 프록시 기반이라 private에 적용할 수 없음.
 <summary>&nbsp;1. 동적 뷰와 정적 뷰의 차이점은 무엇이며, 스프링 부트에서 각각 어디에 저장되어야 하는지 설명해주세요.</summary>
 
 ```
-
+동적 뷰: templates 디렉토리
+정적 뷰: static 디렉토리, 템플릿 엔진
 ```
 </details>
 
@@ -461,7 +462,8 @@ private - 프록시 기반이라 private에 적용할 수 없음.
 <summary>&nbsp;2. HTTP 요청 매개변수와 경로 변수의 차이점을 설명하고, 각각 어떤 상황에서 사용하는 것이 적합한지 설명해주세요.</summary>
 
 ```
-
+HTTP 요청 매개변수: 쿼리 스트링, 필터링/검색, @RequestParam
+경로 변수: 리소스 식별, @PathVariable
 ```
 </details>
 
@@ -469,7 +471,7 @@ private - 프록시 기반이라 private에 적용할 수 없음.
 <summary>&nbsp;3. 타임리프의 주요 특징과 JSP와 비교했을 때의 장점은 무엇인지 설명해주세요.</summary>
 
 ```
-
+내추럴 템플릿(Natural Templates), JAR 배포, 스프링 부트
 ```
 </details>
 
