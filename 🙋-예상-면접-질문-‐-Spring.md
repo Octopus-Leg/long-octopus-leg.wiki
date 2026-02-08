@@ -479,7 +479,7 @@ HTTP 요청 매개변수: 쿼리 스트링, 필터링/검색, @RequestParam
 <summary>&nbsp;4. Model 객체의 역할에 대해 설명해주세요.</summary>
 
 ```
-
+데이터 전달자, Key-Value 구조, View로 데이터 매핑
 ```
 </details>
 
@@ -487,7 +487,7 @@ HTTP 요청 매개변수: 쿼리 스트링, 필터링/검색, @RequestParam
 <summary>&nbsp;5. HTTP 메서드의 종류와 각각에 대해 설명해주세요.</summary>
 
 ```
-
+GET(조회), POST(생성), PUT(수정), DELETE(삭제), PATCH(부분 수정)
 ```
 </details>
 
@@ -495,7 +495,7 @@ HTTP 요청 매개변수: 쿼리 스트링, 필터링/검색, @RequestParam
 <summary>&nbsp;6. @RequestParam, @ModelAttribute, @RequestBody 애너테이션의 역할과 생략 가능 여부에 대해 설명해주세요.</summary>
 
 ```
-
+쿼리 파라미터, 객체 바인딩, JSON/Body 데이터, 기본 타입 생략 가능
 ```
 </details>
 
@@ -503,7 +503,7 @@ HTTP 요청 매개변수: 쿼리 스트링, 필터링/검색, @RequestParam
 <summary>&nbsp;7. HTML 폼(form)은 어떤 HTTP 메서드에서 사용할 수 있는지 설명해주세요.</summary>
 
 ```
-
+GET, POST
 ```
 </details>
 
