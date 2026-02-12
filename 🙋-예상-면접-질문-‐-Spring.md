@@ -516,7 +516,7 @@ GET, POST
 <summary>&nbsp;1. 스프링의 웹 스코프 종류와 각각의 특징을 설명해주세요.</summary>
 
 ```
-
+@RequestScope, HTTP 요청, @SessionScope, HTTP 세션, @ApplicationScope, 인스턴스 생명주기
 ```
 </details>
 
@@ -524,7 +524,7 @@ GET, POST
 <summary>&nbsp;2. 요청 스코프 빈을 어떤 상황에서 사용하는 것이 적합한지 설명해주세요.</summary>
 
 ```
-
+로그인 자격 증명 처리, 민감한 데이터, 독립적 요청 처리
 ```
 </details>
 
@@ -532,7 +532,7 @@ GET, POST
 <summary>&nbsp;3. 요청 스코프 빈을 사용할 때 주의해야 할 점은 무엇인지 설명해주세요.</summary>
 
 ```
-
+@PostConstruct, 데이터베이스 조회, 네트워크 호출, 성능 저하
 ```
 </details>
 
@@ -540,7 +540,7 @@ GET, POST
 <summary>&nbsp;4. 요청 스코프 빈이 멀티스레드 환경에서 안전한 이유에 대해 설명해주세요.</summary>
 
 ```
-
+요청당 새 인스턴스, 독립적인 인스턴스, 동기화 불필요
 ```
 </details>
 
@@ -548,7 +548,7 @@ GET, POST
 <summary>&nbsp;5. 세션 스코프란 무엇이며, 요청 스코프와의 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
-
+세션 유지 기간, 인스턴스 재사용, 데이터 공유
 ```
 </details>
 
