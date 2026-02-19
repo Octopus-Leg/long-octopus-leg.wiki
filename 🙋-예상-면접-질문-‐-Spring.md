@@ -633,7 +633,7 @@ GET, POST
 <summary>&nbsp;6. HTTP 응답 상태 코드 200, 400, 404, 500의 의미에 대해 설명해주세요.</summary>
 
 ```
-
+OK, Bad Request, Not Found, Interal Server Error
 ```
 </details>
 
@@ -641,7 +641,7 @@ GET, POST
 <summary>&nbsp;7. 컨트롤러에서 직접 예외 처리하는 방법과 @RestControllerAdvice를 사용하는 방법의 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
-
+비즈니스 로직, 예외 전역 처리
 ```
 </details>
 
@@ -649,7 +649,7 @@ GET, POST
 <summary>&nbsp;8. ResponseEntity&lt;?&gt; 에서 와일드카드(?)를 사용하는 이유는 무엇인지 설명해주세요.</summary>
 
 ```
-
+제네릭, 다양한 응답 타입, 유연성
 ```
 </details>
 
@@ -657,7 +657,7 @@ GET, POST
 <summary>&nbsp;9. @RequestBody를 사용할 때 스프링이 기본적으로 가정하는 데이터 형식은 무엇인지 설명해주세요.</summary>
 
 ```
-
+JSON
 ```
 </details>
 
@@ -665,7 +665,7 @@ GET, POST
 <summary>&nbsp;10. 클라이언트가 잘못된 JSON 형식으로 데이터를 보내면 어떤 HTTP 상태 코드가 반환되는지 설명해주세요.</summary>
 
 ```
-
+400 Bad Request
 ```
 </details>
 
@@ -673,7 +673,7 @@ GET, POST
 <summary>&nbsp;11. POST 요청에서 @RequestBody를 사용하지 않고 데이터를 받을 수 있는 다른 방법은 무엇이 있을지 설명해주세요.</summary>
 
 ```
-
+@ModelAttribute, @RequestParam
 ```
 </details>
 
