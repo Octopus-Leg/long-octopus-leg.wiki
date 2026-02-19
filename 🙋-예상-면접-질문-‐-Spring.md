@@ -646,7 +646,7 @@ GET, POST
 </details>
 
 <details>
-<summary>&nbsp;8. ResponseEntity<?> 에서 와일드카드(?)를 사용하는 이유는 무엇인지 설명해주세요.</summary>
+<summary>&nbsp;8. ResponseEntity&lt;?&gt; 에서 와일드카드(?)를 사용하는 이유는 무엇인지 설명해주세요.</summary>
 
 ```
 
