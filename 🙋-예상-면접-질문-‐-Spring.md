@@ -593,7 +593,7 @@ GET, POST
 <summary>&nbsp;1. REST API와 Spring MVC의 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
-
+뷰 렌더링 O / 뷰 렌더링 X, HTTP 응답으로 직접 전송, 디스패처 서블릿
 ```
 </details>
 
@@ -601,7 +601,7 @@ GET, POST
 <summary>&nbsp;2. @Controller 애너테이션과 @RestController 애너테이션에 대해서 설명해주세요.</summary>
 
 ```
-
+뷰 이름 반환 / @Controller + @ResponseBody 결합, 코드 중복 방지
 ```
 </details>
 
@@ -609,7 +609,7 @@ GET, POST
 <summary>&nbsp;3. @ResponseBody 애너테이션의 역할은 무엇인지 설명해주세요.</summary>
 
 ```
-
+뷰 이름이 아닌 데이터 직접 전송, HTTP 응답 본문, @RestController로 생략 가능
 ```
 </details>
 
@@ -617,7 +617,7 @@ GET, POST
 <summary>&nbsp;4. DTO(Data Transfer Object)란 무엇이고 왜 사용하는지 설명해주세요.</summary>
 
 ```
-
+두 앱 간 데이터 전송 모델링, JSON 직렬화/역직렬화, 클라이언트-서버 간 데이터 교환
 ```
 </details>
 
@@ -625,7 +625,7 @@ GET, POST
 <summary>&nbsp;5. ResponseEntity를 사용하는 이유와 장점에 대해 설명해주세요.</summary>
 
 ```
-
+응답 본문 / 상태 코드 / 헤더 직접 지정, 202 Accepted, 400 Bad Request, 유연한 응답 구성
 ```
 </details>
 
