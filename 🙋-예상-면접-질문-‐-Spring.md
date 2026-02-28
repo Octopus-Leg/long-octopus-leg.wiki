@@ -686,7 +686,7 @@ JSON
 <summary>&nbsp;1. OpenFeign이란 무엇이며, 어떤 상황에서 사용하는지 설명해주세요.</summary>
 
 ```
-
+Spring Cloud, 선언적 HTTP 클라이언트, @FeignClient, @EnableFeignClients
 ```
 </details>
 
@@ -694,7 +694,7 @@ JSON
 <summary>&nbsp;2. OpenFeign과 RestTemplate의 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
-
+명령형, 재시도, 폴백 / 선언적
 ```
 </details>
 
@@ -702,7 +702,7 @@ JSON
 <summary>&nbsp;3. RestTemplate이란 무엇이며, 어떤 상황에서 사용하는지 설명해주세요.</summary>
 
 ```
-
+Spring 3, 동기, HttpHeaders, HttpEntity, exchange(), 레거시
 ```
 </details>
 
@@ -710,7 +710,7 @@ JSON
 <summary>&nbsp;4. WebClient란 무엇이며, 기존 RestTemplate과의 주요 차이점은 무엇인지 설명해주세요.</summary>
 
 ```
-
+WebFlux, 비동기, 논블로킹, 리액티브 앱에만 권장, block()
 ```
 </details>
 
