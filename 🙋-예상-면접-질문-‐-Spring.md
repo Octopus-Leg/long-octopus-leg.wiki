@@ -723,7 +723,7 @@ WebFlux, 비동기, 논블로킹, 리액티브 앱에만 권장, block()
 <summary>&nbsp;1. 데이터 소스(DataSource)란 무엇이고, 왜 사용하는지 설명해주세요.</summary>
 
 ```
-
+커넥션 풀, 자원효율성
 ```
 </details>
 
@@ -731,7 +731,7 @@ WebFlux, 비동기, 논블로킹, 리액티브 앱에만 권장, block()
 <summary>&nbsp;2. JDBC 드라이버를 직접 사용하는 것과 데이터 소스를 사용하는 것의 차이점에 대해 설명해주세요.</summary>
 
 ```
-
+연결 방식의 유연성과 성능, 유지보수
 ```
 </details>
 
@@ -739,7 +739,7 @@ WebFlux, 비동기, 논블로킹, 리액티브 앱에만 권장, block()
 <summary>&nbsp;3. JdbcTemplate이란 무엇이고, 언제 사용하는지 설명해주세요.</summary>
 
 ```
-
+헬퍼 클래스, 반복 코드 제거, 리소스 반납 자동화, 예외 변환
 ```
 </details>
 
@@ -747,7 +747,7 @@ WebFlux, 비동기, 논블로킹, 리액티브 앱에만 권장, block()
 <summary>&nbsp;4. RowMapper가 무엇이고 왜 사용하는지 설명해주세요.</summary>
 
 ```
-
+ResultSet -> 자바 객체, 객체 매핑, 반복 로직 분리
 ```
 </details>
 
@@ -755,7 +755,7 @@ WebFlux, 비동기, 논블로킹, 리액티브 앱에만 권장, block()
 <summary>&nbsp;5. 가격 데이터를 double 대신 BigDecimal로 사용하는 이유에 대해 설명해주세요.</summary>
 
 ```
-
+부동 소수점 오차, 정밀도
 ```
 </details>
 
