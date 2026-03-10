@@ -792,7 +792,7 @@ READ_UNCOMMITTED, READ_COMMITTED, REPEATABLE_READ, SERIALIZABLE
 <summary>&nbsp;4. 트랜잭션 동작 원리에 대해 설명해주세요.</summary>
 
 ```
-AOP 애스펙트, @Transactional, 자동 롤백, 커밋
+AOP 프록시, @Transactional, 자동 롤백, 커밋
 ```
 </details>
 
