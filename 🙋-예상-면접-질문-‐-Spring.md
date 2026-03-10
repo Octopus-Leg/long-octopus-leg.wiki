@@ -800,6 +800,7 @@ AOP 프록시, @Transactional, commit(), rollback()
 <summary>&nbsp;5. 체크 예외에 대해 설명하고, 트랜잭션에서 체크 예외가 롤백이 되려면 어떻게 해야하는지 설명해주세요.</summary>
 
 ```
+컴파일 타임, 언체크 예외만 자동 롤백, rollbackFor 옵션
 ```
 
 </details>
@@ -808,6 +809,7 @@ AOP 프록시, @Transactional, commit(), rollback()
 <summary>&nbsp;6. 트랜잭션 메서드에서 예외를 직접 처리하면 어떻게 되는지 설명해주세요.</summary>
 
 ```
+예외 전파 차단, 롤백 실패
 ```
 
 </details>
@@ -816,6 +818,7 @@ AOP 프록시, @Transactional, commit(), rollback()
 <summary>&nbsp;7. 읽기 전용 작업에는 @Transactional(readOnly = true)를 붙이는 것이 좋은지 설명해주세요.</summary>
 
 ```
+변경 감지(Dirty Check) 생략, 성능 최적화, 가독성
 ```
 
 </details>
