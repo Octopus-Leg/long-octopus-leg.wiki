@@ -768,7 +768,7 @@ ResultSet -> 자바 객체, 객체 매핑, 반복 로직 분리
 <summary>&nbsp;1. 트랜잭션이란 무엇이고, ACID 속성에 대해 설명해주세요.</summary>
 
 ```
-
+논리적 작업 단위, 원자성(Atomicity), 일관성(Consistency), 격리성(Isolation), 지속성(Durability)
 ```
 </details>
 
@@ -776,7 +776,7 @@ ResultSet -> 자바 객체, 객체 매핑, 반복 로직 분리
 <summary>&nbsp;2. 트랜잭션 전파 속성에 대해 설명해주세요.</summary>
 
 ```
-
+REQUIRED(기본값), REQUIRES_NEW, SUPPORTS, NOT_SUPPORTED, MANDATORY, NEVER, NESTED
 ```
 </details>
 
@@ -784,7 +784,7 @@ ResultSet -> 자바 객체, 객체 매핑, 반복 로직 분리
 <summary>&nbsp;3. 트랜잭션 격리 수준에 대해 설명해주세요.</summary>
 
 ```
-
+READ_UNCOMMITTED, READ_COMMITTED, REPEATABLE_READ, SERIALIZABLE
 ```
 </details>
 
@@ -792,7 +792,7 @@ ResultSet -> 자바 객체, 객체 매핑, 반복 로직 분리
 <summary>&nbsp;4. 트랜잭션 동작 원리에 대해 설명해주세요.</summary>
 
 ```
-
+AOP 애스펙트, @Transactional, 자동 롤백, 커밋
 ```
 </details>
 
