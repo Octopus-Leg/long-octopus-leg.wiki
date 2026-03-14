@@ -856,6 +856,7 @@ AOP 프록시, @Transactional, commit(), rollback()
 <summary>&nbsp;4. 마커 인터페이스가 무엇인지 설명해주세요.</summary>
 
 ```
+메서드 미포함, 런타임 타입 식별
 ```
 
 </details>
@@ -864,6 +865,7 @@ AOP 프록시, @Transactional, commit(), rollback()
 <summary>&nbsp;5. @Query 애너테이션을 사용하는 이유를 설명해주세요.</summary>
 
 ```
+JPQL 졍의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴파일 시점 문법 체크
 ```
 
 </details>
@@ -872,6 +874,7 @@ AOP 프록시, @Transactional, commit(), rollback()
 <summary>&nbsp;6. 메서드 이름 기반 쿼리 생성의 단점을 설명해주세요.</summary>
 
 ```
+가독성 저하, 동적 쿼리 한계
 ```
 
 </details>
