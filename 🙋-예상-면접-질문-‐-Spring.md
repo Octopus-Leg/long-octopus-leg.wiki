@@ -832,6 +832,7 @@ AOP 프록시, @Transactional, commit(), rollback()
 <summary>&nbsp;1. 스프링 데이터가 무엇인지 설명해주세요.</summary>
 
 ```
+영속성, 인터페이스, 보일러플레이트 코드 제거
 ```
 
 </details>
@@ -840,6 +841,7 @@ AOP 프록시, @Transactional, commit(), rollback()
 <summary>&nbsp;2. 데이터 영속성을 구현하는 방법들을 나열하고 각각의 특징을 설명해주세요.</summary>
 
 ```
+JDBC, ORM, NoSQL
 ```
 
 </details>
@@ -848,6 +850,10 @@ AOP 프록시, @Transactional, commit(), rollback()
 <summary>&nbsp;3. Repository, CrudRepository, PagingAndSortingRepository의 차이점을 설명해주세요.</summary>
 
 ```
+계층 구조: Repository → CrudRepository → PagingAndSortingRepository
+Repository: 마커 인터페이스, 메서드X
+CrudRepository: 기본 CRUD (save, findById, findAll, delete 등)
+PagingAndSortingRepository: 정렬/페이징 추가 (Sort, Pageable)
 ```
 
 </details>
