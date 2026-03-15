@@ -871,7 +871,7 @@ PagingAndSortingRepository: 정렬/페이징 추가 (Sort, Pageable)
 <summary>&nbsp;5. @Query 애너테이션을 사용하는 이유를 설명해주세요.</summary>
 
 ```
-JPQL 졍의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴파일 시점 문법 체크
+JPQL 정의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴파일 시점 문법 체크
 ```
 
 </details>
