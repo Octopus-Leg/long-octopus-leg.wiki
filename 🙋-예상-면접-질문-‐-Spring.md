@@ -891,9 +891,10 @@ JPQL 정의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴�
 <summary><h3> 15 | 스프링 앱 테스트 </h3></summary>
 
 <details>
-<summary>&nbsp;1. 단위테스트와 통합 테스트의 차이점에 대해 설명해주세요.</summary>
+<summary>&nbsp;1. 단위테스트와 통합테스트의 차이점에 대해 설명해주세요.</summary>
 
 ```
+
 ```
 
 </details>
@@ -926,6 +927,7 @@ JPQL 정의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴�
 <summary>&nbsp;5. verify() 메서드의 용도와 사용법에 대해 설명해주세요.</summary>
 
 ```
+행위 검증(반환값이 없는 로직), 호출 횟수, 파라미터 확인, verify(service, times(1)).save(any())
 ```
 
 </details>
@@ -934,6 +936,7 @@ JPQL 정의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴�
 <summary>&nbsp;6. assertThrows()는 언제 사용하는지 설명해주세요.</summary>
 
 ```
+예외 테스트
 ```
 
 </details>
@@ -942,6 +945,7 @@ JPQL 정의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴�
 <summary>&nbsp;7. 스프링 시큐리티가 적용된 컨트롤러는 어떻게 테스트하는지 설명해주세요.</summary>
 
 ```
+@WithMockUser(가짜 인증 주체 생성), SecurityMockMvcConfigurers
 ```
 
 </details>
@@ -950,6 +954,7 @@ JPQL 정의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴�
 <summary>&nbsp;8. 테스트 실행 시간을 단축하는 방법은 무엇인지 설명해주세요.</summary>
 
 ```
+Context Caching, 계층별 테스트(@WebMvcTest), @Mock 사용
 ```
 
 </details>
@@ -958,6 +963,7 @@ JPQL 정의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴�
 <summary>&nbsp;9. 테스트 코드도 리팩토링이 필요한지 설명해주세요.</summary>
 
 ```
+O, 유지보수, 문서화 역할, 신뢰도
 ```
 
 </details>
