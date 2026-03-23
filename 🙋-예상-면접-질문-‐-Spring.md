@@ -894,7 +894,8 @@ JPQL 정의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴�
 <summary>&nbsp;1. 단위테스트와 통합테스트의 차이점에 대해 설명해주세요.</summary>
 
 ```
-
+단위테스트: 의존성 격리, Mock 객체
+통합테스트: @SpringBootTest
 ```
 
 </details>
@@ -903,6 +904,7 @@ JPQL 정의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴�
 <summary>&nbsp;2. Mock 객체를 사용하는 이유는 무엇인지 설명해주세요.</summary>
 
 ```
+의존성 격리, 속도, 동작 제어
 ```
 
 </details>
@@ -911,6 +913,8 @@ JPQL 정의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴�
 <summary>&nbsp;3. @Mock과 @MockBean의 차이점에 대해 설명해주세요.</summary>
 
 ```
+@Mock: Mockito 제공, 모의 객체를 생성하여 필드에 주입함
+@MockBean: Spring Boot Test 제공, 모의 객체가 애플리케이션 컨텍스트에 추가됨
 ```
 
 </details>
@@ -919,6 +923,7 @@ JPQL 정의, 네이티브 SQL(nativeQuery = true), 복잡한 쿼리/조인, 컴�
 <summary>&nbsp;4. Given-When-Then 패턴에 대해 설명해주세요.</summary>
 
 ```
+Given(가정), When(호출/실행), Then(유효성 검사)
 ```
 
 </details>
