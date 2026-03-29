@@ -1029,6 +1029,7 @@ GET(데이터 조회), POST(데이터 추가), PUT(데이터 변경), DELETE(데
 <summary>&nbsp;6. HTTP 상태 코드에 대해 아는대로 설명해주세요.</summary>
 
 ```
+2xx-성공, 3xx-리다이렉션, 4xx-클라이언트 오류, 5xx-서버오류
 ```
 
 </details>
@@ -1037,6 +1038,7 @@ GET(데이터 조회), POST(데이터 추가), PUT(데이터 변경), DELETE(데
 <summary>&nbsp;7. POST와 PUT의 차이점을 설명해주세요.</summary>
 
 ```
+멱등성, 리소스 생성과 수정
 ```
 
 </details>
@@ -1045,6 +1047,7 @@ GET(데이터 조회), POST(데이터 추가), PUT(데이터 변경), DELETE(데
 <summary>&nbsp;8. JSON이란 무엇이고 왜 사용하는지 설명해주세요.</summary>
 
 ```
+키-값 쌍, 경량 데이터 포맷, 가독성, 언어 독립성
 ```
 
 </details>
@@ -1053,6 +1056,7 @@ GET(데이터 조회), POST(데이터 추가), PUT(데이터 변경), DELETE(데
 <summary>&nbsp;9. JSON과 XML의 차이점을 설명해주세요.</summary>
 
 ```
+직관적인 구조, 역직렬화 속도, 오버헤드
 ```
 
 </details>
