@@ -1,1 +1,338 @@
 ## [📖 자바 ORM 표준 JPA 프로그래밍](https://github.com/Octopus-Leg/long-octopus-leg/wiki/%F0%9F%93%96-%EC%9E%90%EB%B0%94-ORM-%ED%91%9C%EC%A4%80-JPA-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
+
+<details>
+<summary>&nbsp;1. JPA(Java Persistence API)란 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;2. JPA가 제공하는 ORM(Object-Relational Mapping) 기능이란 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;3. JPA를 사용하는 이유(장점)는 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;4. JPA를 사용할 때 고려해야 할 단점은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;5. JPA는 어떤 데이터베이스 시스템과 호환되나요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;6. JPA의 주요 구현체에는 무엇이 있나요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;7. JPA와 JDBC의 차이점은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;8. JPA와 Hibernate의 차이점은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;9. Hibernate에서 Session과 Transaction의 역할은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;10. JPA에서 엔티티(Entity)란 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;11. JPA에서 Entity의 생명 주기(Life Cycle)와 상태(State) 전이는 어떻게 이루어지나요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;12. JPA에서 영속성 컨텍스트(Persistence Context)란 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;13. JPA에서 영속성 컨텍스트의 생명 주기는 어떻게 이루어지나요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;14. JPA에서 영속성 컨텍스트가 엔티티를 관리하는 방법은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;15. JPA에서 쓰기 지연 SQL 저장소란 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;16. JPA에서 Dirty Checking이란 무엇이며, 어떻게 이루어지나요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;17. JPA에서 Proxy란 무엇이며, 어떻게 생성되고 사용되나요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;18. JPA에서 EntityManager란 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;19. JPA에서 EntityManager의 주요 메서드는 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;20. JPA에서 EntityManager를 사용할 때 주의할 점은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;21. JPA에서 persist() 메서드는 무엇을 하는 메서드인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;22. JPA에서 flush() 메서드는 무엇을 하는 메서드인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;23. JPA의 1차 캐시와 2차 캐시의 차이점은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;24. JPA에서 쿼리 캐시를 사용하는 방법은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;25. JPA에서 트랜잭션(Transaction) 관리는 어떻게 이루어지나요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;26. JPA에서 Transaction의 Isolation Level은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;27. JPA에서 Transaction의 Propagation은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;28. JPA에서 @Transactional 어노테이션을 사용하는 이유는 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;29. JPA에서 지연 로딩(Lazy Loading)과 즉시 로딩(Eager Loading)의 차이점은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;30. JPA에서 FetchType.LAZY로 설정했을 때 N+1 문제가 발생하는 이유는 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;31. JPA를 사용할 때 고려해야 할 성능 최적화 전략은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;32. JPA의 낙관적(Optimistic) 락과 비관적(Pessimistic) 락의 차이는 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;33. JPA에서 연관 관계(OneToMany, ManyToOne 등)를 매핑하는 방법은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;34. JPA에서 OneToOne 양방향 연관 관계를 설정하는 방법은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;35. JPA에서 OneToMany 양방향 연관 관계를 설정하는 방법은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;36. JPA에서 ManyToMany 양방향 연관 관계를 설정하는 방법은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;37. JPA에서 CascadeType의 종류와 의미는 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;38. JPA에서 orphanRemoval 옵션은 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;39. JPA에서 Inheritance(상속) 매핑이란 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;40. JPA에서 Inheritance 전략에는 어떤 것이 있나요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;41. JPA에서 Single Table 전략이란 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;42. JPA에서 Joined Table 전략이란 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;43. JPA에서 Table per Concrete Class 전략이란 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;44. JPA에서 Embedded Object란 무엇이며, 어떻게 사용하나요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;45. JPA에서 JPQL(JPA Query Language)이란 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;46. JPA에서 Named Query란 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;47. JPA에서 Criteria API란 무엇이며, 사용하는 이유는 무엇인가요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;48. Hibernate에서 Native SQL Query를 작성하는 방법은 무엇인가요?</summary>
+
+```
+
+```
+</details>
