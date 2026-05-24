@@ -476,7 +476,7 @@ AVL 트리 - 높이 차이가 최대 1, 회전 연산(불균형 발생 시)
 
 </details>
 <details>
-<summary>&nbsp;4. 다음 소스 코드의 결과는 '0.3000000000000000004'입니다. 그 이유를 설명해 보세요. 파이썬 print(0.1 + 0.2) </summary>
+<summary>&nbsp;4. 다음 소스 코드의 결과는 '0.3000000000000000004'입니다. 그 이유를 설명해 보세요. 파이썬 <code>print(0.1 + 0.2)</code> </summary>
 
 ```
 
@@ -485,6 +485,8 @@ AVL 트리 - 높이 차이가 최대 1, 회전 연산(불균형 발생 시)
 </details>
 <details>
 <summary>&nbsp;5. 다음 소스 코드에는 성능상의 문제가 있습니다. 어떤 문제인지 설명해 보세요.</summary>
+<img width="430" height="250" alt="image" src="https://github.com/user-attachments/assets/700bb55a-8405-4c96-a35d-eb4d3b77035e" />
+
 
 ```
 
@@ -536,7 +538,7 @@ AVL 트리 - 높이 차이가 최대 1, 회전 연산(불균형 발생 시)
 ```
 </details>
 <details>
-<summary>&nbsp;12.코딩을 하다가 한글이 깨지면 어떻게 대처해야 할까요?</summary>
+<summary>&nbsp;12. 코딩을 하다가 한글이 깨지면 어떻게 대처해야 할까요?</summary>
 
 ```
 
