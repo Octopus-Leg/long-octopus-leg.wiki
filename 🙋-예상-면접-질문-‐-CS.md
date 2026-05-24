@@ -447,3 +447,193 @@ AVL 트리 - 높이 차이가 최대 1, 회전 연산(불균형 발생 시)
 </details>
 
 ## [📖 이것이 취업을 위한 컴퓨터 과학이다 with CS 기술 면접](https://github.com/Octopus-Leg/long-octopus-leg/wiki/%F0%9F%93%96-%EC%9D%B4%EA%B2%83%EC%9D%B4-%EC%B7%A8%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%BB%B4%ED%93%A8%ED%84%B0-%EA%B3%BC%ED%95%99%EC%9D%B4%EB%8B%A4-with-CS-%EA%B8%B0%EC%88%A0-%EB%A9%B4%EC%A0%91)
+
+<details>
+<summary><h3> 02 | 컴퓨터 구조 </h3></summary>
+
+<details>
+<summary>&nbsp;1. RAM과 하드 디스크의 차이를 설명해 보세요.</summary>
+
+```
+
+```
+
+</details>
+<details>
+<summary>&nbsp;2. 병렬성과 동시성, 두 개념의 차이를 예시와 함께 설명해 보세요.</summary>
+
+```
+
+```
+
+</details>
+<details>
+<summary>&nbsp;3. CPU가 자발적으로 발생시키는 인터럽트와 CPU가 받아들이는 인터럽트의 차이가 무엇인지 설명해 보세요.</summary>
+
+```
+
+```
+
+</details>
+<details>
+<summary>&nbsp;4. 다음 소스 코드의 결과는 '0.3000000000000000004'입니다. 그 이유를 설명해 보세요. 파이썬 print(0.1 + 0.2) </summary>
+
+```
+
+```
+
+</details>
+<details>
+<summary>&nbsp;5. 다음 소스 코드에는 성능상의 문제가 있습니다. 어떤 문제인지 설명해 보세요.</summary>
+
+```
+
+```
+
+</details>
+<details>
+<summary>&nbsp;6. 장치 드라이버는 왜 설치해야 하나요?</summary>
+
+```
+
+```
+
+</details>
+<details>
+<summary>&nbsp;7. 파이프라이닝이란 무엇이며, 어떻게 CPU의 성능을 향상시키는지 설명해 보세요.</summary>
+
+```
+
+```
+
+</details>
+<details>
+<summary>&nbsp;8. GPU와 CPU를 비교하여 설명해 보세요.</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;9. base64 인코딩이란 무엇이며, 어디에서 base64 인코딩을 사용하는지 설명해 보세요.</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;10. 동일한 소스 코드라 하더라도 애플 M1 컴퓨터에서 컴파일해 만든 실행 파일을 인텔 x86 컴퓨터로 옮겨 실행할 수 없는 이유를 설명해 보세요.</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;11. 하드웨어적 스레드와 소프트웨어적 스레드의 차이에 대해 설명해 보세요.</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;12.코딩을 하다가 한글이 깨지면 어떻게 대처해야 할까요?</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;13. PCIe란 무엇이며, PCIe가 연결 부품의 성능과 어떤 연관이 있는지 설명해 보세요.</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;14. 캐시 미스란 무엇이며, 캐시 미스가 프로그램의 성능에 어떤 영향을 끼치는지 설명해 보세요.</summary>
+
+```
+
+```
+</details>
+<details>
+<summary>&nbsp;15. 유니코드란 무엇인지 설명해 보세요.</summary>
+
+```
+
+```
+</details>
+
+---
+</details>
+
+<details>
+<summary><h3> 03 | 운영체제 </h3></summary>
+
+
+<details>
+<summary>&nbsp;1. </summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;2. </summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;3. </summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;4. </summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;5. </summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;6. </summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;7. </summary>
+
+```
+
+```
+</details>
+
+<details>
+<summary>&nbsp;8. </summary>
+
+```
+
+```
+</details>
+
+---
+</details>
