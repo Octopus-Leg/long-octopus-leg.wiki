@@ -6,7 +6,7 @@
 
 ## 📌 주요 섹션
 
-### [01 | 네트워크](https://github.com/2025-cs-study/2025-CS-Study/blob/main/network/README.md)
-### [02 | 운영체제](https://github.com/2025-cs-study/2025-CS-Study/blob/main/os/README.md)
-### [03 | 데이터베이스](https://github.com/2025-cs-study/2025-CS-Study/blob/main/database/README.md)
-### [04 | 자료 구조](https://github.com/2025-cs-study/2025-CS-Study/blob/main/datastructure/README.md)
+### [01 | 네트워크](http://github.com/Octopus-Leg/long-octopus-leg/blob/main/cs/cs_interview_notes/network/README.md)
+### [02 | 운영체제](http://github.com/Octopus-Leg/long-octopus-leg/blob/main/cs/cs_interview_notes/os/README.md)
+### [03 | 데이터베이스](http://github.com/Octopus-Leg/long-octopus-leg/blob/main/cs/cs_interview_notes/database/README.md)
+### [04 | 자료 구조](https://github.com/Octopus-Leg/long-octopus-leg/blob/main/cs/cs_interview_notes/data_structure/README.md)
