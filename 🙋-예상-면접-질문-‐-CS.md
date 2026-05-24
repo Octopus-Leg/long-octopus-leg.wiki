@@ -446,4 +446,4 @@ AVL 트리 - 높이 차이가 최대 1, 회전 연산(불균형 발생 시)
 ---
 </details>
 
-## [📖 이것이 취업을 위한 컴퓨터 과학이다 with CS 기술 면접](https://github.com/2025-cs-study/long-octopus-leg/wiki/%F0%9F%93%96-%EB%A9%B4%EC%A0%91%EC%9D%84-%EC%9C%84%ED%95%9C-CS-%EC%A0%84%EA%B3%B5%EC%A7%80%EC%8B%9D-%EB%85%B8%ED%8A%B8)
+## [📖 이것이 취업을 위한 컴퓨터 과학이다 with CS 기술 면접](https://github.com/Octopus-Leg/long-octopus-leg/wiki/%F0%9F%93%96-%EC%9D%B4%EA%B2%83%EC%9D%B4-%EC%B7%A8%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%BB%B4%ED%93%A8%ED%84%B0-%EA%B3%BC%ED%95%99%EC%9D%B4%EB%8B%A4-with-CS-%EA%B8%B0%EC%88%A0-%EB%A9%B4%EC%A0%91)
