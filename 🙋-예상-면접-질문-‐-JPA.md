@@ -32,28 +32,28 @@
 <summary>&nbsp;5. JPA는 어떤 데이터베이스 시스템과 호환되나요?</summary>
 
 ```
-
+데이터베이스 방언(Dialect), 대부분의 RDBMS, 특정 DB 종속성 없음
 ```
 </details>
 <details>
 <summary>&nbsp;6. JPA의 주요 구현체에는 무엇이 있나요?</summary>
 
 ```
-
+Hibernate(하이버네이트), EclipseLink, Spring Data JPA
 ```
 </details>
 <details>
 <summary>&nbsp;7. JPA와 JDBC의 차이점은 무엇인가요?</summary>
 
 ```
-
+자바 최하위 DB API, 반복적인 SQL 작업, 생산성과 추상화 레벨
 ```
 </details>
 <details>
 <summary>&nbsp;8. JPA와 Hibernate의 차이점은 무엇인가요?</summary>
 
 ```
-
+인터페이스와 구현체의 관계
 ```
 </details>
 <details>
