@@ -4,28 +4,28 @@
 <summary>&nbsp;1. JPA(Java Persistence API)란 무엇인가요?</summary>
 
 ```
-
+ORM 기술 표준, 인터페이스 모음, 패러다임 불일치 해결, 객체 중심 설계
 ```
 </details>
 <details>
 <summary>&nbsp;2. JPA가 제공하는 ORM(Object-Relational Mapping) 기능이란 무엇인가요?</summary>
 
 ```
-
+객체와 테이블 매핑, SQL 자동 생성, 상태 변화 감지
 ```
 </details>
 <details>
 <summary>&nbsp;3. JPA를 사용하는 이유(장점)는 무엇인가요?</summary>
 
 ```
-
+개발 생산성 향상, 유지보수성, 비즈니스 로직 집중, DB 종속X
 ```
 </details>
 <details>
 <summary>&nbsp;4. JPA를 사용할 때 고려해야 할 단점은 무엇인가요?</summary>
 
 ```
-
+N+1 문제, 영속성 컨텍스트, 복잡한 쿼리 한계(QueryDSL 필요)
 ```
 </details>
 <details>
