@@ -89,28 +89,28 @@ DB 테이블 매핑, 자바 객체, @Entity, @Id
 <summary>&nbsp;13. JPA에서 영속성 컨텍스트의 생명 주기는 어떻게 이루어지나요?</summary>
 
 ```
-
+EntityManager, 트랜잭션, 생성 및 종료, 트랜잭션 범위의 연속성 컨텍스트
 ```
 </details>
 <details>
 <summary>&nbsp;14. JPA에서 영속성 컨텍스트가 엔티티를 관리하는 방법은 무엇인가요?</summary>
 
 ```
-
+1차 캐시, 동일성 보장, 쓰기 지연, 변경 감지(Dirty Checking)
 ```
 </details>
 <details>
 <summary>&nbsp;15. JPA에서 쓰기 지연 SQL 저장소란 무엇인가요?</summary>
 
 ```
-
+쿼리 저장, 트랜잭션 커밋, flush(), 네트워크 비용 감소
 ```
 </details>
 <details>
 <summary>&nbsp;16. JPA에서 Dirty Checking이란 무엇이며, 어떻게 이루어지나요?</summary>
 
 ```
-
+변경 감지, 스냅샷, 트랜잭션 커밋 시점, 자동 Update 쿼리
 ```
 </details>
 <details>
