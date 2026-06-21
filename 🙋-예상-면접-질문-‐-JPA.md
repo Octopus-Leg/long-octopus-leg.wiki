@@ -60,28 +60,29 @@ Hibernate(하이버네이트), EclipseLink, Spring Data JPA
 <summary>&nbsp;9. Hibernate에서 Session과 Transaction의 역할은 무엇인가요?</summary>
 
 ```
-
+Session: DB 연결, 영속성 컨텍스트 관리
+Transaction: 작업의 논리적 단위, 원자성 보장
 ```
 </details>
 <details>
 <summary>&nbsp;10. JPA에서 엔티티(Entity)란 무엇인가요?</summary>
 
 ```
-
+DB 테이블 매핑, 자바 객체, @Entity, @Id
 ```
 </details>
 <details>
 <summary>&nbsp;11. JPA에서 Entity의 생명 주기(Life Cycle)와 상태(State) 전이는 어떻게 이루어지나요?</summary>
 
 ```
-
+비영속, 영속, 준영속, 삭제
 ```
 </details>
 <details>
 <summary>&nbsp;12. JPA에서 영속성 컨텍스트(Persistence Context)란 무엇인가요?</summary>
 
 ```
-
+엔티티 영구 저장, EntityManager, 1차 캐시, 동일성 보장, 쓰기 지연, 변경 감지
 ```
 </details>
 <details>
