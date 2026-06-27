@@ -131,7 +131,14 @@ EntityManager, 트랜잭션, 생성 및 종료, 트랜잭션 범위의 연속성
 <summary>&nbsp;19. JPA에서 EntityManager의 주요 메서드는 무엇인가요?</summary>
 
 ```
-persist()(저장), find()(조회), remove()(삭제), merge()(병합), flush()(DB 동기화), detach()(분리), clear()(초기화), getReference()(프록시)
+persist() - 저장
+find() - 조회
+remove() - 삭제
+merge() - 병합
+flush() - DB 동기화
+detach() - 분리
+clear() - 초기화
+getReference() - 프록시
 ```
 </details>
 <details>
