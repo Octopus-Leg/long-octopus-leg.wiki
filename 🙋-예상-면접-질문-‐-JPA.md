@@ -117,28 +117,28 @@ EntityManager, 트랜잭션, 생성 및 종료, 트랜잭션 범위의 연속성
 <summary>&nbsp;17. JPA에서 Proxy란 무엇이며, 어떻게 생성되고 사용되나요?</summary>
 
 ```
-
+가짜 객체, 지연 로딩(Lazy Loading), getReference(), 프록시 초기화
 ```
 </details>
 <details>
 <summary>&nbsp;18. JPA에서 EntityManager란 무엇인가요?</summary>
 
 ```
-
+영속성 컨텍스트 접근, EntityManagerFactory, 트랜잭션 단위
 ```
 </details>
 <details>
 <summary>&nbsp;19. JPA에서 EntityManager의 주요 메서드는 무엇인가요?</summary>
 
 ```
-
+persist()(저장), find()(조회), remove()(삭제), merge()(병합), flush()(DB 동기화), detach()(분리), clear()(초기화), getReference()(프록시)
 ```
 </details>
 <details>
 <summary>&nbsp;20. JPA에서 EntityManager를 사용할 때 주의할 점은 무엇인가요?</summary>
 
 ```
-
+스레드 간 공유 금지(Thread-safe 하지 않음), 동시성 문제, 트랜잭션
 ```
 </details>
 <details>
