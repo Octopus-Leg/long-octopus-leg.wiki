@@ -152,28 +152,30 @@ getReference() - 프록시
 <summary>&nbsp;21. JPA에서 persist() 메서드는 무엇을 하는 메서드인가요?</summary>
 
 ```
-
+비영속 상태의 엔티티 객체를 영속성 컨텍스트에 저장해서 영속 상태로 만드는 메서드
++ 쓰기 지연 SQL 저장소에 쿼리되었다가 커밋 혹은 플러시 시에 한 번에 반영
 ```
 </details>
 <details>
 <summary>&nbsp;22. JPA에서 flush() 메서드는 무엇을 하는 메서드인가요?</summary>
 
 ```
-
+영속성 컨텍스트 변경 내용 데이터베이스 동기화, 쓰기 지연 SQL 저장소 데이터베이스 즉시 전송, 커밋X
 ```
 </details>
 <details>
 <summary>&nbsp;23. JPA의 1차 캐시와 2차 캐시의 차이점은 무엇인가요?</summary>
 
 ```
-
+캐시 유지 범위 - 1차: 엔티티 매니저 내부(햐나의 트랙잭션, 요청 단위) / 2차: 애플리케이션 전체 공유(전역 캐시)
 ```
 </details>
 <details>
 <summary>&nbsp;24. JPA에서 쿼리 캐시를 사용하는 방법은 무엇인가요?</summary>
 
 ```
-
+2차 캐시 활성화(hibernate.cache.use_query_cache 속성 true)
+setCacheable(true) 혹은 @QueryHints를 사용.
 ```
 </details>
 <details>
