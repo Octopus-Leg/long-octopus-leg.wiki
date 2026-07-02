@@ -182,28 +182,28 @@ setCacheable(true) 혹은 @QueryHints를 사용.
 <summary>&nbsp;25. JPA에서 트랜잭션(Transaction) 관리는 어떻게 이루어지나요?</summary>
 
 ```
-
+EntityTransaction (begin, commit, rollback), flush, dirty checking, @Transactional
 ```
 </details>
 <details>
 <summary>&nbsp;26. JPA에서 Transaction의 Isolation Level은 무엇인가요?</summary>
 
 ```
-
+데이터베이스의 기본 격리 수준(READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ(기본값), SERIALIZABLE), @Transactional 옵션
 ```
 </details>
 <details>
 <summary>&nbsp;27. JPA에서 Transaction의 Propagation은 무엇인가요?</summary>
 
 ```
-
+전파 속성, REQUIRED(기본값), REQUIRES_NEW(새로 생성)
 ```
 </details>
 <details>
 <summary>&nbsp;28. JPA에서 @Transactional 어노테이션을 사용하는 이유는 무엇인가요?</summary>
 
 ```
-
+선언적 트랜잭션 관리, AOP 프록시, 트랜잭션 범위의 영속성 컨텍스트, LazyInitializationException 방지
 ```
 </details>
 <details>
