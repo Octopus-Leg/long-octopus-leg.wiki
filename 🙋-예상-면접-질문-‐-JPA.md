@@ -210,28 +210,29 @@ EntityTransaction (begin, commit, rollback), flush, dirty checking, @Transaction
 <summary>&nbsp;29. JPA에서 지연 로딩(Lazy Loading)과 즉시 로딩(Eager Loading)의 차이점은 무엇인가요?</summary>
 
 ```
-
+FetchType.LAZY, FetchType.EAGER, 프록시 객체 조회, 연관된 엔티티 조회 시점.
 ```
 </details>
 <details>
 <summary>&nbsp;30. JPA에서 FetchType.LAZY로 설정했을 때 N+1 문제가 발생하는 이유는 무엇인가요?</summary>
 
 ```
-
+조회 대상 엔티티 수(쿼리 1회), 연관 데이터 각각 조회(쿼리 N회), 루프를 통한 프록시 초기화
 ```
 </details>
 <details>
 <summary>&nbsp;31. JPA를 사용할 때 고려해야 할 성능 최적화 전략은 무엇인가요?</summary>
 
 ```
-
+지연 로딩, N+1 문제 해결 -> fetch join 혹은 entitygraph, 배치 크기(IN), DTO 직접 조회(영속성 컨텍스트 관리X)
 ```
 </details>
 <details>
 <summary>&nbsp;32. JPA의 낙관적(Optimistic) 락과 비관적(Pessimistic) 락의 차이는 무엇인가요?</summary>
 
 ```
-
+낙관적 - 충돌이 안 날거라고 가정, 실제 락 X, @Version 필드 수정 시 버전 체크, 애플리케이션 레벨
+비관적 - 충돌이 날거라고 가정, 실제 락 O 
 ```
 </details>
 <details>
