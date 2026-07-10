@@ -239,28 +239,28 @@ FetchType.LAZY, FetchType.EAGER, 프록시 객체 조회, 연관된 엔티티 �
 <summary>&nbsp;33. JPA에서 연관 관계(OneToMany, ManyToOne 등)를 매핑하는 방법은 무엇인가요?</summary>
 
 ```
-
+외래 키(FK) 참조, @ManyToOne, @OneToMany, @JoinColumn, 연관관계의 주인 설정
 ```
 </details>
 <details>
 <summary>&nbsp;34. JPA에서 OneToOne 양방향 연관 관계를 설정하는 방법은 무엇인가요?</summary>
 
 ```
-
+@OneToOne, 연관관계의 주인 - @JoinColumn(), 연관관계의 주인X - mappedBy()
 ```
 </details>
 <details>
 <summary>&nbsp;35. JPA에서 OneToMany 양방향 연관 관계를 설정하는 방법은 무엇인가요?</summary>
 
 ```
-
+다대일(N:1) 양방향, 다(N)가 연관관계의 주인, @OneToMany(mappedBy="...")
 ```
 </details>
 <details>
 <summary>&nbsp;36. JPA에서 ManyToMany 양방향 연관 관계를 설정하는 방법은 무엇인가요?</summary>
 
 ```
-
+@ManyToMany+@JoinTable, 양방향은 mappedBy, @ManyToMany 사용 지양, @OneToMany와 @ManyToOne로 분해
 ```
 </details>
 <details>
