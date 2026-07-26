@@ -267,28 +267,28 @@ FetchType.LAZY, FetchType.EAGER, 프록시 객체 조회, 연관된 엔티티 �
 <summary>&nbsp;37. JPA에서 CascadeType의 종류와 의미는 무엇인가요?</summary>
 
 ```
-
+CascadeType, 영속성 전이, ALL, PERSIST, REMOVE
 ```
 </details>
 <details>
 <summary>&nbsp;38. JPA에서 orphanRemoval 옵션은 무엇인가요?</summary>
 
 ```
-
+orphanRemoval = true, 고아 객체 제거, 참조 제거
 ```
 </details>
 <details>
 <summary>&nbsp;39. JPA에서 Inheritance(상속) 매핑이란 무엇인가요?</summary>
 
 ```
-
+@Inheritance, 객체의 상속 구조, DB 관계형 테이블 매핑
 ```
 </details>
 <details>
 <summary>&nbsp;40. JPA에서 Inheritance 전략에는 어떤 것이 있나요?</summary>
 
 ```
-
+JOINED, SINGLE_TABLE, TABLE_PER_CLASS
 ```
 </details>
 <details>
