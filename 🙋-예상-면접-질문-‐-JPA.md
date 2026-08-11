@@ -295,28 +295,28 @@ JOINED, SINGLE_TABLE, TABLE_PER_CLASS
 <summary>&nbsp;41. JPA에서 Single Table 전략이란 무엇인가요?</summary>
 
 ```
-
+InheritanceType.SINGLE_TABLE, @DiscriminatorColumn, @DiscriminatorValue, 조인 없음, null 허용
 ```
 </details>
 <details>
 <summary>&nbsp;42. JPA에서 Joined Table 전략이란 무엇인가요?</summary>
 
 ```
-
+InheritanceType.JOINED, PK = FK, @PrimaryKeyJoinColumn, 정규화, 조회 시 성능 저하
 ```
 </details>
 <details>
 <summary>&nbsp;43. JPA에서 Table per Concrete Class 전략이란 무엇인가요?</summary>
 
 ```
-
+InheritanceType.TABLE_PER_CLASS, 부모 컬럼 포, 추상 클래스, not null, UNION 조회
 ```
 </details>
 <details>
 <summary>&nbsp;44. JPA에서 Embedded Object란 무엇이며, 어떻게 사용하나요?</summary>
 
 ```
-
+@Embeddable, @Embedded, 기본 생성자 필수, @AttributeOverrides, 불변 객체, equals와 hashCode 재정의
 ```
 </details>
 <details>
